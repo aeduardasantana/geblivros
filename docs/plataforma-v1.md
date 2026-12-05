@@ -18,3 +18,7 @@ A página `homologacao/index.html` contém um protótipo estático de catálogo,
 7. Somente então validar e conectar pagamentos reais; verificar retorno assinado/autêntico conforme provedor, reconciliação, idempotência, cancelamento e reembolso. Realizar teste ponta a ponta antes de habilitar vendas.
 ## Limites
 Nenhuma API de pagamento foi configurada. O protótipo não constitui checkout operacional nem foi homologado em navegador. Nenhuma mudança deve ser incorporada à main sem revisão.
+
+## Atualização — 2026-12-05
+Domínio oficial indicado pela direção: https://geblivros.grupoeduardabispo.com.br/. CNAME e DNS não alterados; publicação e resolução do domínio ainda precisam ser confirmadas.
+O protótipo agora usa `homologacao/api.php`, que calcula os valores no servidor, valida os itens e o aceite, exige token de sessão, evita repetição da mesma operação e grava pedidos fictícios temporariamente na sessão PHP. Não há persistência MySQL, pagamento, dados pessoais ou entrega. `docs/schema-proposto.sql` contém modelo inicial de sete tabelas, ainda não aplicado. Requisitos de homologação: PHP 7.3+ com sessões funcionais (preferir versão suportada), HTTPS, testes de catálogo, pedidos, repetição, isolamento de sessões e mobile. A implantação está restrita à branch de desenvolvimento; não há URL de preview ativa.
