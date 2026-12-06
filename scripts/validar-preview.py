@@ -134,7 +134,7 @@ directory_page = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 if production:
     directory_page = meta(directory_page, domain+'/acervo/', 'Catálogo de livros digitais e materiais de leitura do GEB Livros, por coleção e tema.','Acervo completo | GEB Livros',True)
 write('acervo/index.html', directory_page)
-write('homologacao/lps/index.html', directory_page.replace('href="../','href="../../').replace('href="https://geblivros.grupoeduardabispo.com.br/acervo/"','href="https://geblivros.grupoeduardabispo.com.br/acervo/"').replace('content="index,follow"','content="noindex,nofollow"'))
+write('homologacao/lps/index.html', directory_page.replace('href="../','href="../../').replace('src="../','src="../../').replace('href="https://geblivros.grupoeduardabispo.com.br/acervo/"','href="https://geblivros.grupoeduardabispo.com.br/acervo/"').replace('content="index,follow"','content="noindex,nofollow"'))
 home = (out/'index.html').read_text()
 home = home.replace('Cada obra tem uma página própria. Escolha pelo tema, conheça a proposta editorial e acompanhe a liberação do acesso.','Encontre leituras por tema, conheça os títulos e consulte as condições de acesso.').replace('Uma livraria em expansão · GEB','Livraria digital · GEB').replace('Coleções em construção','Coleções temáticas').replace('seleção sendo organizada','Explore o acervo')
 home = home.replace('<noscript>', '<p><a href="acervo/" style="text-decoration:underline;font-weight:700">Ver índice completo de títulos</a></p><noscript>', 1)
@@ -148,6 +148,8 @@ for p in data:
     cover = out/'assets'/'capas'/(p['slug']+'.svg')
     svg = cover.read_text().replace('PROPOSTA EDITORIAL','GEB LIVROS').replace('CAPA CONCEITUAL','GEB LIVROS')
     svg = re.sub(r'<text[^>]*>GBL-(?:CAND|LEG)-\d+</text>','',svg)
+    if p['id'] == 'GBL-CAND-031':
+        svg = (out/'assets'/'capas'/'repensando-o-casamento-em-crise-027.svg').read_text()
     cover.write_text(svg)
     rel = 'livro/'+p['slug']+'/index.html'
     content = public_copy((out/rel).read_text(), p)
