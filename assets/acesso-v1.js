@@ -10,643 +10,750 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "lei-da-atracao-em-perspectiva-002": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 19,90"
+    "price": "R$ 19,90",
+    "currency": "BRL"
   },
   "encontrar-uma-parceria-compativel-003": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "estilos-de-aprendizagem-e-personalidade-004": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "conhecer-alguem-para-compartilhar-a-vida-005": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "intimidade-e-romance-006": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "reavivar-o-romance-007": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "namoro-online-com-consciencia-008": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "relacionamentos-amorosos-009": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "encontros-rapidos-e-novas-conexoes-010": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "financas-da-familia-em-ordem": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "preparando-se-para-o-relacionamento-certo-012": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "relacionamentos-e-compatibilidade-013": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "o-discurso-de-casamento-014": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "ideias-para-um-dia-dos-namorados-memoravel-015": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "reflexoes-sobre-crises-conjugais-016": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "fazendo-e-mantendo-amigos-017": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "cuidado-com-o-relacionamento-018": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "casamento-dentro-do-orcamento": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "economia-no-dia-a-dia-da-familia-020": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "crises-no-casamento-021": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "conexoes-com-autenticidade-022": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "confianca-em-si-023": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "economia-no-casamento-024": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "fe-e-casamento-025": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "ferias-com-a-familia-026": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "repensando-o-casamento-em-crise-027": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-convidar-alguem-para-sair-028": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "depois-do-termino-029": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "comecando-a-namorar-030": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "repensando-o-casamento-em-crise-edicao-a-conferir-031": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "guarda-de-filhos-pontos-de-atencao-032": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "amor-incondicional-033": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "desejos-e-escolhas-034": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 19,90"
+    "price": "R$ 19,90",
+    "currency": "BRL"
   },
   "a-arte-de-fazer-um-convite-035": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "conexao-e-atracao-036": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "amor-e-relacionamentos-037": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "encontros-online-em-cinco-etapas-038": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "apos-o-fim-de-uma-relacao-039": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "voce-consegue-040": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 19,90"
+    "price": "R$ 19,90",
+    "currency": "BRL"
   },
   "metas-em-acao": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 9,90"
+    "price": "R$ 9,90",
+    "currency": "BRL"
   },
   "o-poder-do-pensamento-positivo-042": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "abundancia-em-perspectiva-043": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "melhorando-o-estilo-de-vida-044": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "saude-mental-e-cotidiano-045": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "linguagem-corporal-046": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "mente-e-memoria-047": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "reflexoes-sobre-felicidade-048": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "conectando-etapas-049": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "a-felicidade-comeca-com-voce-050": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "persistencia-no-caminho-para-o-sucesso-051": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "cinco-etapas-para-refletir-sobre-proposito-052": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "compreendendo-as-emocoes-053": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "lidando-com-a-raiva-054": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "tecnicas-de-atencao-e-reflexao-055": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "ideias-de-promocao-e-comunicacao-056": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "reflexoes-sobre-amor-057": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-falar-em-palco-058": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "persuasao-com-responsabilidade-059": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "riqueza-e-lei-da-atracao-em-perspectiva-060": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "lidando-com-a-timidez-061": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "entendendo-a-linguagem-corporal-062": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "escrevendo-seu-proprio-livro-063": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "voce-nasceu-para-vencer-064": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "mentalidade-de-sucesso-065": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "sete-reflexoes-para-uma-vida-feliz-066": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "saude-mental-reflexoes-e-cuidado-067": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "pensamento-e-habitos-068": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "ilusionismo-e-leitura-mental-069": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "estrategias-de-lideranca-070": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "mentalidade-financeira-em-perspectiva-071": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "mentalidade-para-o-sucesso-072": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "projeto-pessoal-073": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "gratidao-e-perspectiva-074": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "falar-em-publico-para-iniciantes-075": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "a-magia-da-linguagem-corporal-076": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "o-poder-de-criar-seu-futuro": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 27,90"
+    "price": "R$ 27,90",
+    "currency": "BRL"
   },
   "por-que-sonhar": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 26,90"
+    "price": "R$ 26,90",
+    "currency": "BRL"
   },
   "a-obra-do-lider": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 17,90"
+    "price": "R$ 17,90",
+    "currency": "BRL"
   },
   "adoracao-sem-palavras": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 18,90"
+    "price": "R$ 18,90",
+    "currency": "BRL"
   },
   "o-poder-do-empoderamento": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 19,90"
+    "price": "R$ 19,90",
+    "currency": "BRL"
   },
   "a-alegria-de-sonhar": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 25,90"
+    "price": "R$ 25,90",
+    "currency": "BRL"
   },
   "seo-para-sites-de-sucesso-077": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 0,00"
+    "price": "R$ 0,00",
+    "currency": "BRL"
   },
   "taticas-de-marketing-digital-078": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "tempo-e-dinheiro-nos-negocios-em-casa-079": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "criando-uma-marca-online-080": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "organizando-as-dividas-081": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "planejando-viagens-com-mais-organizacao-082": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "decoracao-de-festas-como-negocio-083": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "renda-extra-com-artesanato-084": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "erros-comuns-no-planejamento-de-viagens-085": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "educacao-e-convivencia-com-caes-086": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "infoprodutos-ideias-e-primeiros-passos-087": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "marketing-criativo-para-pequenos-negocios-098": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "taticas-de-seo-e-experiencia-do-visitante-099": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "sucesso-no-marketing-por-e-mail-100": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "pagina-de-vendas-eficaz-101": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "seu-primeiro-site-de-membros-102": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "trafego-para-sites-e-negocios-digitais-103": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "seo-para-blogs-estudo-de-caso-104": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "marketing-nas-redes-sociais-105": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "squeeze-page-secrets-106": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "US$ 3.99",
+    "currency": "USD"
   },
   "show-de-conversoes-107": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 0,00"
+    "price": "R$ 0,00",
+    "currency": "BRL"
   },
   "dicas-valiosas-para-promover-seu-site-108": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 0,00"
+    "price": "R$ 0,00",
+    "currency": "BRL"
   },
   "sua-empresa-na-internet-109": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 0,00"
+    "price": "R$ 0,00",
+    "currency": "BRL"
   },
   "os-segredos-da-criacao-de-videos-110": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 0,00"
+    "price": "R$ 0,00",
+    "currency": "BRL"
   },
   "guia-pratico-marketing-internet-pequenas-empresas-111": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 0,00"
+    "price": "R$ 0,00",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;
@@ -670,7 +777,7 @@ document.querySelectorAll('[data-access]').forEach(node => {
     node.replaceWith(a);
   } else { node.disabled = true; }
 });
-document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = offer.price === 'R$ 0,00' ? (en ? 'Free' : 'Gratuito') : offer.price;});
+document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = /^(?:R\$|US\$) 0[,.]00$/.test(offer.price) ? (en ? 'Free' : 'Gratuito') : offer.price;});
 document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = en ? 'Price' : 'Preço do material';});
 document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = en ? (active ? (free ? 'Free access.' : 'Continue to checkout.') : 'This title is coming soon. No payment is being collected.') : active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
 document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = en ? (active ? (free ? 'Select FREE ACCESS to open the book.' : 'Select ACCESS NOW to continue.') : 'Access is not yet available. Check this page for availability.') : active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});

@@ -23,7 +23,11 @@ for p in data:
     cover = f'assets/capas/{slug}.svg'
     content = (root/html).read_text()
     assert f'data-product="{slug}"' in content and 'data-access' in content and 'noindex,nofollow' in content
-    assert f'R$ {p["price"]}' in content and access[slug]['price'] == f'R$ {p["price"]}'
+    currency = p.get('currency', 'BRL')
+    assert currency in ('BRL','USD') and (p.get('language') != 'en' or currency == 'USD'), (slug, 'moeda inválida')
+    assert re.fullmatch(r'\d+,\d{2}',p['price']), (slug,'preço inválido')
+    raw_price = ('US$ '+p['price'].replace(',','.') if currency == 'USD' else 'R$ '+p['price'])
+    assert raw_price in content and access[slug]['price'] == raw_price and access[slug].get('currency') == currency, (slug,'preço ou moeda divergente')
     assert cover in content
     ET.parse(root/cover)
     paths += [html, cover]
@@ -90,8 +94,11 @@ def meta(content, canonical, description, title, indexed):
     content = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="'+escape(description, quote=True)+'">', content, count=1)
     tags = '<link rel="canonical" href="'+canonical+'"><meta property="og:type" content="website"><meta property="og:title" content="'+escape(title, quote=True)+'"><meta property="og:description" content="'+escape(description, quote=True)+'"><meta property="og:url" content="'+canonical+'">'
     return content.replace('</head>', tags+'</head>', 1)
+def display_price(p):
+    if p['price']=='0,00': return 'Gratuito'
+    return 'US$ '+p['price'].replace(',','.') if p.get('currency')=='USD' else 'R$ '+p['price']
 def card(p, prefix):
-    return '<li><a href="'+prefix+'livro/'+p['slug']+'/">'+escape(p['title'])+'</a> · '+escape(p['category'])+' · '+('Gratuito' if p['price']=='0,00' else 'R$ '+escape(p['price']))+'</li>'
+    return '<li><a href="'+prefix+'livro/'+p['slug']+'/">'+escape(p['title'])+'</a> · '+escape(p['category'])+' · '+escape(display_price(p))+'</li>'
 
 # Copy pública: conteúdo comercial estável; bastidores permanecem na governança.
 editorial = json.loads((root/'config/copy-publica.json').read_text())
@@ -138,10 +145,12 @@ def public_type(p):
     return 'Material digital'
 def options(values, default):
     return '<option value="">'+escape(default)+'</option>'+''.join('<option value="'+escape(v,quote=True)+'">'+escape(v)+'</option>' for v in sorted(set(values),key=str.casefold))
-rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">'+('Gratuito' if p['price']=='0,00' else 'R$ '+escape(p['price']))+'</td></tr>' for p in visible)
+rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'" data-currency="'+escape(p.get('currency','BRL'))+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">'+escape(display_price(p))+'</td></tr>' for p in visible)
 directory_page = (root/'templates/acervo.html').read_text()
 directory_page = directory_page.replace('@@ROWS@@',rows).replace('@@TYPES@@',options([public_type(p) for p in visible],'Todos os tipos')).replace('@@CATEGORIES@@',options([p['category'] for p in visible],'Todas as categorias')).replace('@@COUNT@@',str(len(visible)))
 assert '@@' not in directory_page
+assert directory_page.count('<tr data-price=') == len(visible)
+assert all('href="../livro/'+p['slug']+'/"' in directory_page for p in visible)
 if production:
     directory_page = meta(directory_page, domain+'/acervo/', 'Consulte o acervo do GEB Livros por título, tipo, categoria e preço.','Acervo completo | GEB Livros',True)
 write('acervo/index.html', directory_page)
