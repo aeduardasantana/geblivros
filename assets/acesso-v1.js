@@ -985,6 +985,83 @@ const offers = {
     "url": "",
     "price": "R$ 0,00",
     "currency": "BRL"
+  },
+  "one-two-punch-customer-testimonials-151": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "top-10-mistakes-to-avoid-in-internet-marketing-152": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "dez-erros-a-evitar-no-marketing-digital-153": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "marketing-viral-conteudo-e-alcance-154": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "o-poder-dos-grupos-155": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-48-hour-plan-156": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "fundamentos-para-divulgar-seu-site-157": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "guia-de-geracao-de-contatos-158": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-forex-mastermind-trading-concepts-159": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "forex-conceitos-e-riscos-da-negociacao-160": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "guia-do-trabalho-a-partir-de-casa-161": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 19,90",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;

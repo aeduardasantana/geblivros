@@ -756,5 +756,71 @@
     "context": "Junior Resende apresenta sua perspectiva sobre etapas de venda, começando pela comunicação de pré-venda e pelas informações ao cliente. O material não garante resultados.",
     "practice": "Explique a oferta com clareza e respeite a autonomia do cliente.",
     "ready": true
+  },
+  "one-two-punch-customer-testimonials-151": {
+    "audience": "For readers interested in customer testimonials and business credibility.",
+    "context": "The 2006 guide discusses requesting customer testimonials and presenting verifiable feedback in sales communications. Its examples reflect the original publication period.",
+    "practice": "Request voluntary, accurate feedback and obtain permission before publishing it.",
+    "ready": true
+  },
+  "top-10-mistakes-to-avoid-in-internet-marketing-152": {
+    "audience": "For readers who want to reflect on common challenges in internet marketing.",
+    "context": "The guide discusses unrealistic expectations, the time and commitment needed to develop an online business, and misconceptions about earnings. It does not guarantee results.",
+    "practice": "Set realistic goals and account for learning, time and operating costs.",
+    "ready": true
+  },
+  "dez-erros-a-evitar-no-marketing-digital-153": {
+    "audience": "Para leitores interessados em compreender dificuldades comuns no marketing digital.",
+    "context": "O guia aborda expectativas irrealistas, tempo e dedicação necessários para desenvolver um negócio online e equívocos sobre ganhos financeiros. Não há garantia de resultados.",
+    "practice": "Estabeleça objetivos realistas e considere tempo de aprendizagem e custos de operação.",
+    "ready": true
+  },
+  "marketing-viral-conteudo-e-alcance-154": {
+    "audience": "Para leitores interessados nos fundamentos do marketing viral.",
+    "context": "O guia apresenta elementos de campanhas virais, redes sociais, compartilhamento de conteúdo, exemplos históricos e ideias de divulgação. A distribuição de conteúdo não garante alcance ou vendas.",
+    "practice": "Planeje conteúdo útil, facilite seu compartilhamento e avalie a resposta do público.",
+    "ready": true
+  },
+  "o-poder-dos-grupos-155": {
+    "audience": "Para leitores interessados em criar e desenvolver grupos em redes sociais.",
+    "context": "O relatório aborda criação de grupos no Facebook, componentes essenciais, conteúdo, expansão da comunidade e utilização dos grupos na divulgação de iniciativas. As orientações de plataforma refletem a época da edição.",
+    "practice": "Defina o propósito do grupo, regras de participação e uma rotina de conteúdo útil.",
+    "ready": true
+  },
+  "the-48-hour-plan-156": {
+    "audience": "For readers interested in the early stages of launching a website.",
+    "context": "The author describes a personal process for moving from an idea to a published website, including tools, keyword research and domain selection. The title reflects the author's experience, not a guaranteed deadline.",
+    "practice": "Outline your website's purpose, required resources and launch tasks; verify current tools.",
+    "ready": true
+  },
+  "fundamentos-para-divulgar-seu-site-157": {
+    "audience": "Para iniciantes interessados em entender a presença de negócios na internet.",
+    "context": "A obra apresenta orientações introdutórias para negócios digitais e referências a mecanismos de busca e diretórios. A lista de serviços retrata o período da publicação.",
+    "practice": "Revise a organização do site e consulte os canais de divulgação atualmente disponíveis.",
+    "ready": true
+  },
+  "guia-de-geracao-de-contatos-158": {
+    "audience": "Para profissionais interessados em compreender estratégias de prospecção.",
+    "context": "O guia apresenta estratégias promocionais para atrair contatos em diferentes tipos de negócios, incluindo marketing de rede e lojas online. Não há promessa de quantidade ilimitada de contatos.",
+    "practice": "Defina seu público e escolha canais que respeitem consentimento, privacidade e preferências de contato.",
+    "ready": true
+  },
+  "the-forex-mastermind-trading-concepts-159": {
+    "audience": "For readers interested in understanding the terminology and risks of foreign exchange markets.",
+    "context": "The guide presents examples of traders, range, breakout and trend trading concepts, and trading psychology. Foreign exchange trading can involve substantial losses, particularly with leverage; the book does not guarantee returns.",
+    "practice": "Read critically and distinguish historical examples from verified current information. This is not a recommendation to trade.",
+    "ready": true
+  },
+  "forex-conceitos-e-riscos-da-negociacao-160": {
+    "audience": "Para leitores interessados em conhecer terminologia e riscos do mercado cambial.",
+    "context": "O guia apresenta exemplos de traders, conceitos de negociação por faixa, rompimento e tendência, além de psicologia da negociação. Operações cambiais podem gerar perdas expressivas, especialmente com alavancagem; não há garantia de retorno.",
+    "practice": "Leia criticamente e diferencie exemplos históricos de informações atuais verificadas. O material não recomenda operar.",
+    "ready": true
+  },
+  "guia-do-trabalho-a-partir-de-casa-161": {
+    "audience": "Para leitores interessados em conhecer diferentes modelos de atividade econômica na internet.",
+    "context": "O guia de 2017 aborda modelos de comércio eletrônico, comunidades, conteúdo, marketing de afiliados, produtos de informação e marketing de rede. Os exemplos refletem a época da publicação, sem garantia de ganhos.",
+    "practice": "Compare competências, custos, demanda e riscos de cada modelo antes de decidir.",
+    "ready": true
   }
 }
