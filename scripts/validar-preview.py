@@ -185,19 +185,23 @@ if production:
     print(f'SEO: {len(urls)} URLs no sitemap; {len(data)-len(indexable)} LPs aguardam revisão antes de indexação.')
 
 
-# Rodapé institucional único para todas as páginas, inclusive futuras LPs.
+# Rodapé institucional nas páginas de navegação; LPs preservam o rodapé original.
 footer_template = (root/'templates/rodape.html').read_text()
 shutil.copyfile(root/'assets/rodape.css', out/'assets/rodape.css')
 for page in out.rglob('*.html'):
-    depth = len(page.relative_to(out).parts)-1
-    prefix = '../'*depth or './'
+    parts = page.relative_to(out).parts
     html = page.read_text()
-    footer = footer_template.replace('@@ROOT@@',prefix)
-    html, n = re.subn(r'<footer\b[^>]*>[\s\S]*?</footer>', lambda m: footer, html, count=1, flags=re.I)
-    if not n:
-        html = html.replace('</body>',footer+'</body>',1)
-    html = html.replace('</head>','<link rel="stylesheet" href="'+prefix+'assets/rodape.css"></head>',1)
-    assert html.count('class="geb-footer"') == 1
+    is_lp = len(parts) == 3 and parts[0] == 'livro' and parts[1] != 'modelo'
+    if is_lp:
+        assert '<footer' in html and 'class="geb-footer"' not in html, (page,'rodapé minimalista ausente')
+    else:
+        prefix = '../'*(len(parts)-1) or './'
+        footer = footer_template.replace('@@ROOT@@',prefix)
+        html, n = re.subn(r'<footer\b[^>]*>[\s\S]*?</footer>', lambda m: footer, html, count=1, flags=re.I)
+        if not n:
+            html = html.replace('</body>',footer+'</body>',1)
+        html = html.replace('</head>','<link rel="stylesheet" href="'+prefix+'assets/rodape.css"></head>',1)
+        assert html.count('class="geb-footer"') == 1
     assert set(re.findall(r'mailto:([^"?\s]+)',html)) <= {'contato@grupoeduardabispo.com.br'}, (page,'contato não autorizado')
     page.write_text(html)
 

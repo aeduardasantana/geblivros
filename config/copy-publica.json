@@ -498,5 +498,23 @@
     "context": "O livro aborda pesquisa de nicho, plataformas de associação, domínio, hospedagem, meios de pagamento, organização de conteúdo, aquisição e retenção de membros. As ferramentas citadas refletem a época da edição.",
     "practice": "Defina o público, o conteúdo recorrente e os recursos necessários antes de escolher uma plataforma. Compare opções atuais de tecnologia.",
     "ready": true
+  },
+  "trafego-para-sites-e-negocios-digitais-103": {
+    "audience": "Para profissionais e empreendedores interessados em conhecer canais de aquisição de visitantes.",
+    "context": "A leitura apresenta estratégias de divulgação por blogs, conteúdo, listas de e-mail, anúncios, afiliados e mecanismos de busca, além de acompanhamento do tráfego. As ferramentas mencionadas refletem a época da edição.",
+    "practice": "Escolha um canal de aquisição, defina um objetivo e acompanhe visitas e ações realizadas no site. Evite spam e confira as ferramentas atualmente disponíveis.",
+    "ready": true
+  },
+  "seo-para-blogs-estudo-de-caso-104": {
+    "audience": "Para leitores interessados em conhecer um estudo de caso histórico de otimização de blogs.",
+    "context": "Anderson Makiyama descreve uma experiência de posicionamento em buscas na edição de 2013–2014, abordando escolha de termos, domínio, configuração de blog, conteúdo, ferramentas e práticas a evitar. O resultado relatado é específico daquela experiência e não constitui garantia atual.",
+    "practice": "Revise títulos, organização de URLs, utilidade do conteúdo e facilidade de navegação. Consulte documentação atual dos buscadores antes de aplicar recomendações técnicas.",
+    "ready": true
+  },
+  "marketing-nas-redes-sociais-105": {
+    "audience": "Para empreendedores que desejam refletir sobre a comunicação comercial em redes sociais.",
+    "context": "O material discute seleção de canais, regras de uso de plataformas, dedicação de tempo e relacionamento com potenciais clientes. As referências a serviços e números de usuários pertencem à época da edição.",
+    "practice": "Escolha canais compatíveis com o público e sua capacidade de produzir conteúdo. Confira as regras vigentes antes de divulgar ofertas.",
+    "ready": true
   }
 }

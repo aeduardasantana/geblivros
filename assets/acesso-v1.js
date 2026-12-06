@@ -593,6 +593,24 @@ const offers = {
     "enabled": false,
     "url": "",
     "price": "R$ 14,90"
+  },
+  "trafego-para-sites-e-negocios-digitais-103": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "seo-para-blogs-estudo-de-caso-104": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "marketing-nas-redes-sociais-105": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
   }
 };
 const slug = document.body.dataset.product;
