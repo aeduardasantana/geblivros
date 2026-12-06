@@ -618,5 +618,77 @@
     "context": "O guia aborda Warrior Special Offers, seleção de nicho, divulgação, tráfego, relacionamento com compradores e recorrência. Os exemplos específicos da plataforma pertencem à época da publicação.",
     "practice": "Avalie a relevância de uma oferta, comunique seus termos com clareza e respeite as regras atuais das comunidades.",
     "ready": true
+  },
+  "free-reports-exposed-128": {
+    "audience": "For readers exploring short-form reports as a marketing resource.",
+    "context": "The guide covers planning and writing a report, incorporating commercial references and distributing it to an audience. The examples belong to the original publication period.",
+    "practice": "Choose a focused topic, outline useful information and consider responsible distribution.",
+    "ready": true
+  },
+  "programacao-php-fundamentos-e-aplicacoes-129": {
+    "audience": "Para estudantes e profissionais interessados em conhecer a linguagem PHP.",
+    "context": "A obra de Anderson Makiyama, publicada em 2013–2014, aborda programação PHP em níveis iniciante, intermediário e avançado, incluindo estruturas de dados e arrays. As versões e práticas técnicas devem ser comparadas à documentação atual.",
+    "practice": "Utilize um ambiente de estudo e consulte a documentação da versão de PHP empregada.",
+    "ready": true
+  },
+  "personality-quadrants-dating-guide-130": {
+    "audience": "For adult readers interested in reflecting on interpersonal differences.",
+    "context": "The guide presents four personality categories and discusses dating and communication in relation to them. Its framework is a popular model, not a validated clinical assessment.",
+    "practice": "Treat categories as tentative perspectives, listen to the individual and respect boundaries.",
+    "ready": true
+  },
+  "programas-de-afiliados-fundamentos-131": {
+    "audience": "Para quem deseja compreender o modelo de negócios de afiliados.",
+    "context": "Dani Edson Pereira apresenta programas de afiliados, mecanismos de indicação, marketing de rede e estratégias de divulgação em uma obra de 2007–2010. As regras das plataformas podem ter mudado.",
+    "practice": "Compare critérios de remuneração, qualidade dos produtos e condições atuais antes de aderir a programas.",
+    "ready": true
+  },
+  "key-principles-for-all-entrepreneurs-132": {
+    "audience": "For readers interested in planning and developing a business.",
+    "context": "The guide discusses goals, understanding markets, trends, learning, growth, money management and marketing. It offers perspectives rather than a guarantee of business results.",
+    "practice": "Set a measurable goal and assess the resources, market and risks involved.",
+    "ready": true
+  },
+  "not-a-writer-not-a-problem-133": {
+    "audience": "For readers interested in organizing blog content.",
+    "context": "The guide discusses the importance of written content, blogging and approaches to maintaining a publication. Some channels and examples reflect its original period.",
+    "practice": "Plan useful content and verify authorship, permissions and quality before publication.",
+    "ready": true
+  },
+  "desafios-do-sucesso-nos-negocios-online-134": {
+    "audience": "Para leitores que desejam refletir sobre dificuldades na atividade online.",
+    "context": "O relatório de 2011 discute razões pelas quais iniciativas de marketing na internet podem falhar. Apresenta a perspectiva do autor, sem garantir resultados.",
+    "practice": "Avalie seus objetivos, recursos e resultados antes de investir em novas estratégias.",
+    "ready": true
+  },
+  "why-some-people-fail-at-internet-marketing-135": {
+    "audience": "For readers reflecting on the challenges of internet marketing.",
+    "context": "The guide discusses business fundamentals, attitudes, strengths, weaknesses and responses to setbacks. Its explanations are perspectives, not guarantees or universal causes of failure.",
+    "practice": "Identify practical barriers, assess capabilities and evaluate results before changing your strategy.",
+    "ready": true
+  },
+  "por-que-algumas-pessoas-falham-no-marketing-na-internet-136": {
+    "audience": "Para leitores interessados em refletir sobre os desafios do marketing na internet.",
+    "context": "O guia discute fundamentos de negócios, atitudes, pontos fortes e fracos e formas de lidar com contratempos. Suas explicações são perspectivas, não causas universais de fracasso.",
+    "practice": "Identifique obstáculos concretos, avalie competências e acompanhe resultados antes de alterar a estratégia.",
+    "ready": true
+  },
+  "why-do-most-clickbank-marketers-fail-137": {
+    "audience": "For readers exploring challenges in affiliate marketing.",
+    "context": "This report discusses nine reasons the author associates with difficulties in ClickBank marketing, including niche selection, audience needs and traffic strategies. It does not guarantee earnings or establish current platform rules.",
+    "practice": "Assess audience needs and product relevance; verify current programme rules.",
+    "ready": true
+  },
+  "ask-that-girl-dating-and-conversation-138": {
+    "audience": "For adult readers interested in communication and dating.",
+    "context": "The guide discusses dating across generations, conversation, single parents, older adults and online dating. Some social assumptions reflect its original edition.",
+    "practice": "Listen to the other person, communicate clearly and respect consent and boundaries.",
+    "ready": true
+  },
+  "the-real-law-of-attraction-code-139": {
+    "audience": "For readers interested in the law of attraction as a self-help belief.",
+    "context": "The guide presents the author's views on the law of attraction, desires, action and financial aspirations. These beliefs are not established scientific laws or guarantees of wealth.",
+    "practice": "Reflect on realistic goals and the concrete steps you can control.",
+    "ready": true
   }
 }

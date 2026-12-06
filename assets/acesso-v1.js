@@ -824,6 +824,90 @@ const offers = {
     "url": "",
     "price": "R$ 14,90",
     "currency": "BRL"
+  },
+  "free-reports-exposed-128": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.99",
+    "currency": "USD"
+  },
+  "programacao-php-fundamentos-e-aplicacoes-129": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 24,90",
+    "currency": "BRL"
+  },
+  "personality-quadrants-dating-guide-130": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "programas-de-afiliados-fundamentos-131": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "key-principles-for-all-entrepreneurs-132": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "not-a-writer-not-a-problem-133": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "desafios-do-sucesso-nos-negocios-online-134": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "why-some-people-fail-at-internet-marketing-135": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "por-que-algumas-pessoas-falham-no-marketing-na-internet-136": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "why-do-most-clickbank-marketers-fail-137": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.99",
+    "currency": "USD"
+  },
+  "ask-that-girl-dating-and-conversation-138": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "the-real-law-of-attraction-code-139": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 4.99",
+    "currency": "USD"
   }
 };
 const slug = document.body.dataset.product;
