@@ -4,6 +4,7 @@
  */
 (() => {
 'use strict';
+document.querySelectorAll('.mark img').forEach(img=>{const fallback=()=>img.closest('.mark').classList.add('logo-failed');img.addEventListener('error',fallback);if(img.complete&&!img.naturalWidth)fallback();});
 const offers = {
   "conversas-que-aproximam-001": {
     "mode": "free",
