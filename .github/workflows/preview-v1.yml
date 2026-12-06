@@ -45,3 +45,8 @@ jobs:
           python3 -c "import pathlib; assert pathlib.Path('/tmp/geb-logo.png').read_bytes().startswith(bytes.fromhex('89504e470d0a1a0a')), 'Logo sem assinatura PNG'"
           curl --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/assets/capas/financas-da-familia-em-ordem.svg -o /tmp/capa.svg
           cmp preview-build/assets/capas/financas-da-familia-em-ordem.svg /tmp/capa.svg
+
+          for path in colecoes/index.html categorias/index.html sobre/index.html contato/index.html assets/taxonomia.json $(find preview-build/colecao preview-build/categoria -name index.html | sed 's|^preview-build/||'); do
+            curl --fail --silent --show-error --retry 2 --max-time 30 "https://geblivros.grupoeduardabispo.com.br/previa-v1/$path?v=$GITHUB_SHA" -o /tmp/geb-check
+            cmp "preview-build/$path" /tmp/geb-check
+          done

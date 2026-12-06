@@ -1,5 +1,5 @@
 from pathlib import Path
-import json, re, shutil, base64, io, sys
+import json, re, shutil, base64, io, sys, unicodedata
 from html import escape
 from PIL import Image, ImageDraw, ImageFont
 from html.parser import HTMLParser
@@ -157,8 +157,57 @@ if production:
     directory_page = meta(directory_page, domain+'/acervo/', 'Consulte o acervo do GEB Livros por título, tipo, categoria e preço.','Acervo completo | GEB Livros',True)
 write('acervo/index.html', directory_page)
 write('homologacao/lps/index.html', directory_page.replace('href="../','href="../../').replace('src="../','src="../../').replace('content="index,follow"','content="noindex,nofollow"'))
+
+# Taxonomia pública gerada pelo catálogo, sem manutenção manual do rodapé.
+def taxonomy_slug(name):
+    return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode().lower()).strip('-')
+collection_names = list(dict.fromkeys(['Negócios','Vida','Aprendizagem','Propósito']+[p['collection'] for p in visible]))
+category_names = sorted({p['category'] for p in visible}, key=str.casefold)
+for names in (collection_names,category_names):
+    assert all(taxonomy_slug(n) for n in names) and len({taxonomy_slug(n) for n in names})==len(names), 'Colisão de endereço de taxonomia'
+taxonomy = {'colecoes': [{'name':n,'slug':taxonomy_slug(n),'count':sum(p['collection']==n for p in visible)} for n in collection_names], 'categorias':[{'name':n,'slug':taxonomy_slug(n),'count':sum(p['category']==n for p in visible)} for n in category_names]}
+write('assets/taxonomia.json',json.dumps(taxonomy,ensure_ascii=False,indent=2))
+shutil.copyfile(root/'assets/navegacao.css',out/'assets/navegacao.css')
+nav_urls = []
+def navigation_page(title, description, body, prefix, route, indexed=False):
+    page = (root/'templates/navegacao.html').read_text().replace('@@ROOT@@',prefix).replace('@@TITLE@@',escape(title)).replace('@@DESCRIPTION@@',escape(description,quote=True)).replace('@@BODY@@',body)
+    assert '@@' not in page
+    if production:
+        page = meta(page,domain+'/'+route+'/',description,title+' | GEB Livros',indexed)
+        if indexed: nav_urls.append(domain+'/'+route+'/')
+    write(route+'/index.html',page)
+def taxonomy_card(item, kind, prefix):
+    return '<a class="tax-card" href="'+prefix+kind+'/'+item['slug']+'/"><h2>'+escape(item['name'])+'</h2><span>'+str(item['count'])+(' título' if item['count']==1 else ' títulos')+'</span></a>'
+def item_card(p,prefix):
+    lang = {'en':'Inglês','es':'Espanhol'}.get(p.get('language','pt-BR').split('-')[0],'Português')
+    return '<article class="book-card"><a href="'+prefix+'livro/'+p['slug']+'/"><img src="'+prefix+'assets/capas/'+p['slug']+'.svg" alt="Capa de '+escape(p['title'],quote=True)+'" width="480" height="720" loading="lazy"><div><small>'+escape(p['category'])+' · '+lang+'</small><h2>'+escape(p['title'])+'</h2><p>'+escape(p['hook'])+'</p><strong>'+escape(display_price(p))+'</strong><span>Conhecer material</span></div></a></article>'
+for kind, field, hub, label in [('colecao','collection','colecoes','Coleções'),('categoria','category','categorias','Categorias')]:
+    entries = taxonomy[hub]
+    navigation_page(label,'Explore '+label.lower()+' de livros e materiais digitais do GEB Livros.','<div class="tax-grid">'+''.join(taxonomy_card(e,kind,'../') for e in entries)+'</div>','../',hub,True)
+    for e in entries:
+        subset = [p for p in visible if p[field]==e['name']]
+        body = '<p class="count">'+str(len(subset))+(' título' if len(subset)==1 else ' títulos')+'</p>'
+        if kind=='colecao' and subset:
+            cats = {p['category'] for p in subset}
+            body += '<nav class="chips" aria-label="Categorias desta coleção">'+''.join('<a href="../../categoria/'+taxonomy_slug(c)+'/">'+escape(c)+'</a>' for c in sorted(cats,key=str.casefold))+'</nav>'
+        if subset:
+            body += '<div class="book-grid">'+''.join(item_card(p,'../../') for p in subset)+'</div>'
+        else:
+            body += '<p>Não há títulos disponíveis nesta coleção no momento. <a href="../../acervo/">Explore o acervo completo.</a></p>'
+        # Evita indexar agrupamentos vazios ou ainda sem conteúdo editorial validado.
+        indexed = sum(p['slug'] in indexable for p in subset)>=2
+        navigation_page(e['name'],'Conheça os títulos de '+e['name']+' no GEB Livros.',body,'../../',kind+'/'+e['slug'],indexed)
+        assert all(('href="../../livro/'+p['slug']+'/"') in (out/kind/e['slug']/'index.html').read_text() for p in subset)
+navigation_page('Sobre o GEB Livros','Conheça a proposta do GEB Livros, uma iniciativa do Grupo Eduarda Bispo.','<div class="prose"><h2>Leitura que move ideias</h2><p>O GEB Livros reúne livros, manuais e materiais digitais para ampliar repertório, apoiar escolhas e aproximar conhecimento da prática.</p><p>Explore os títulos por coleção ou categoria. Cada obra possui uma página própria com apresentação, preço e condição de acesso.</p><p>Uma iniciativa do Grupo Eduarda Bispo.</p><p><a href="../acervo/">Conheça o acervo</a></p></div>','../','sobre',True)
+navigation_page('Contato','Canal de atendimento do GEB Livros.','<div class="prose"><h2>Fale conosco</h2><p>Para dúvidas sobre materiais, condições de acesso e informações institucionais, escreva para:</p><p><a href="mailto:contato@grupoeduardabispo.com.br">contato@grupoeduardabispo.com.br</a></p><p>Este é o canal de contato do GEB Livros.</p></div>','../','contato',True)
+print(f'Taxonomia: {len(collection_names)} coleções, {len(category_names)} categorias, {len(visible)} títulos distintos.')
+
 home = (out/'index.html').read_text()
 home = home.replace('Cada obra tem uma página própria. Escolha pelo tema, conheça a proposta editorial e acompanhe a liberação do acesso.','Encontre leituras por tema, conheça os títulos e consulte as condições de acesso.').replace('Uma livraria em expansão · GEB','Livraria digital · GEB').replace('Coleções em construção','Coleções temáticas').replace('seleção sendo organizada','Explore o acervo')
+home = home.replace('href="#acervo">Acervo</a>','href="acervo/">Acervo</a>').replace('href="#colecoes">Coleções</a>','href="colecoes/">Coleções</a>').replace('href="#sobre">Manifesto</a>','href="sobre/">Sobre</a>')
+for name in collection_names:
+    home = home.replace('href="#acervo" data-collection="'+name+'"','href="colecao/'+taxonomy_slug(name)+'/"')
+home = home.replace('<div class="catalogue" id="acervo">','<p><a href="categorias/" style="text-decoration:underline;font-weight:700">Explorar todas as categorias</a></p><div class="catalogue" id="acervo">',1)
 home = home.replace('<noscript>', '<p><a href="acervo/" style="text-decoration:underline;font-weight:700">Ver índice completo de títulos</a></p><noscript>', 1)
 home = re.sub(r'Ambiente de homologação: .*?Os materiais estão em preparação e serão disponibilizados em breve\.', 'Explore nossos títulos. Novos materiais serão disponibilizados em breve.', home, count=1)
 if production:
@@ -182,6 +231,10 @@ for p in data:
     related = '<section class="wrap faq"><h2>Leituras relacionadas</h2><ul>'+''.join(card(q,'../../') for q in matches[:3])+'</ul><p><a href="../../acervo/" style="text-decoration:underline">Explorar todos os títulos</a></p></section>'
     if p.get('language') == 'en': related = '<section class="wrap faq"><h2>Explore the catalog</h2><p><a href="../../acervo/">View all titles</a></p></section>'
     if p.get('language','').split('-')[0] == 'es': related = '<section class="wrap faq"><h2>Explora el catálogo</h2><p><a href="../../acervo/">Ver todos los títulos</a></p></section>'
+    lang = p.get('language','pt-BR').split('-')[0]
+    cat_label = {'en':'Browse this category','es':'Explorar esta categoría'}.get(lang,'Explorar esta categoria')
+    if p in visible:
+        related += '<p class="wrap"><a href="../../categoria/'+taxonomy_slug(p['category'])+'/">'+cat_label+'</a></p>'
     content = content.replace('</main>',related+'</main>',1).replace('../../homologacao/lps/','../../acervo/').replace('Voltar às prévias','Voltar ao acervo')
     if production:
         content = content.replace('PRÉVIA EDITORIAL · Acesso em preparação','DISPONÍVEL EM BREVE').replace('GEB Livros · Prévia editorial','GEB Livros · Acervo digital')
@@ -189,13 +242,13 @@ for p in data:
         content = meta(content,domain+'/livro/'+p['slug']+'/',desc,p['title']+' | GEB Livros',p['slug'] in indexable)
     write(rel,content)
 if production:
-    urls = [domain+'/',domain+'/acervo/']+[domain+'/livro/'+p['slug']+'/' for p in data if p['slug'] in indexable]
+    urls = [domain+'/',domain+'/acervo/']+nav_urls+[domain+'/livro/'+p['slug']+'/' for p in data if p['slug'] in indexable]
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join('<url><loc>'+escape(u)+'</loc></url>' for u in urls)+'</urlset>\n')
     write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+domain+'/sitemap.xml\n')
     # Mantém os endereços legados sem links fictícios de compra.
     for path, prefix in [('mapa/index.html','../'),('livro/modelo/index.html','../../')]:
         write(path,'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GEB Livros — Acervo</title></head><body><h1>Conheça o acervo do GEB Livros</h1><p><a href="'+prefix+'acervo/">Acessar catálogo completo</a></p></body></html>')
-    assert len(ET.parse(out/'sitemap.xml').getroot()) == len(indexable)+2
+    assert len(ET.parse(out/'sitemap.xml').getroot()) == len(indexable)+2+len(nav_urls)
     assert all('noindex,follow' in (out/'livro'/p['slug']/'index.html').read_text() for p in data if p['slug'] not in indexable)
     print(f'SEO: {len(urls)} URLs no sitemap; {len(data)-len(indexable)} LPs aguardam revisão antes de indexação.')
 
@@ -211,7 +264,9 @@ for page in out.rglob('*.html'):
         assert '<footer' in html and 'class="geb-footer"' not in html, (page,'rodapé minimalista ausente')
     else:
         prefix = '../'*(len(parts)-1) or './'
-        footer = footer_template.replace('@@ROOT@@',prefix)
+        collection_links = ''.join('<a href="'+prefix+'colecao/'+taxonomy_slug(n)+'/">'+escape(n)+'</a>' for n in collection_names)
+        footer = footer_template.replace('@@ROOT@@',prefix).replace('@@COLLECTION_LINKS@@',collection_links)
+        assert '@@' not in footer
         html, n = re.subn(r'<footer\b[^>]*>[\s\S]*?</footer>', lambda m: footer, html, count=1, flags=re.I)
         if not n:
             html = html.replace('</body>',footer+'</body>',1)

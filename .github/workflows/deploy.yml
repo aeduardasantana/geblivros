@@ -42,5 +42,9 @@ jobs:
             curl --fail --silent --show-error --retry 3 --max-time 30 "https://geblivros.grupoeduardabispo.com.br/$path?v=$GITHUB_SHA" -o /tmp/geb-check
             cmp "production-build/$path" /tmp/geb-check
           done
+          for path in colecoes/index.html categorias/index.html sobre/index.html contato/index.html assets/taxonomia.json $(find production-build/colecao production-build/categoria -name index.html | sed 's|^production-build/||'); do
+            curl --fail --silent --show-error --retry 2 --max-time 30 "https://geblivros.grupoeduardabispo.com.br/$path?v=$GITHUB_SHA" -o /tmp/geb-check
+            cmp "production-build/$path" /tmp/geb-check
+          done
           curl --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/ -o /tmp/geb-preview
           grep -q 'catalogGrid' /tmp/geb-preview
