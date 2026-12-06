@@ -1,0 +1,3 @@
+# Acervo — tabela pública
+
+O índice /acervo/ utiliza HTML estático com 81 títulos exibidos e 82 rotas preservadas. Colunas Nome, Tipo, Categoria, Preço; busca por nome, filtros de tipo, categoria e faixa de preço no cabeçalho, ordenação ascendente/descendente e limpeza de filtros. Nome direciona à LP. Preço exibido somente na coluna da tabela, sem rótulo de proposta; vitrine inicial preservada. Tipo E-book conforme classificação disponível e material digital para formatos não determinados ou kits/multimídia sem entregáveis conferidos. Sem alterações de preço ou disponibilidade. Duplicidade provável 031 permanece omitida. A tabela é navegável sem JavaScript; filtros dependem dele. Layout responsivo com rolagem horizontal quando necessária.

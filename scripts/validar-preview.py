@@ -125,16 +125,23 @@ def public_copy(content, p):
     content = content.replace('Voltar às prévias','Voltar ao acervo').replace('../../homologacao/lps/','../../acervo/')
     return content
 
-groups = {}
-for p in data:
-    if p['id'] == 'GBL-CAND-031': continue
-    groups.setdefault(p['collection'], []).append(p)
-directory = ''.join('<section><h2>'+escape(k)+'</h2><ul>'+''.join(card(p,'../') for p in sorted(v,key=lambda x:x['title'].casefold()))+'</ul></section>' for k,v in sorted(groups.items()))
-directory_page = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Catálogo de leituras do GEB Livros, organizado por coleção."><title>Acervo completo | GEB Livros</title><style>body{max-width:950px;margin:0 auto;padding:30px 20px;background:#f7f2ea;color:#0d1020;font:16px/1.65 Arial,sans-serif}a{color:inherit}h1{font:700 42px Georgia,serif}li{padding:5px 0}section{margin:32px 0}img{width:145px}a:focus-visible{outline:3px solid #8474ff}</style></head><body><header><a href="../"><img src="../assets/geb-livros.png" alt="GEB Livros"></a></header><main><h1>Acervo completo</h1><p>Explore nossas coleções. Conheça nossos títulos, seus temas, preços e condições de acesso.</p>'+directory+'</main><footer><a href="../">Voltar à livraria</a></footer></body></html>'
+# Acervo em tabela: HTML rastreável, filtros e ordenação no cabeçalho.
+visible = sorted((p for p in data if p['id'] != 'GBL-CAND-031'),key=lambda p:p['title'].casefold())
+def public_type(p):
+    # Não anunciar um pacote multimídia ou kit sem conferir seus entregáveis.
+    if p.get('pilot') or p.get('legacy') or p['format'].startswith('E-book'):
+        return 'E-book'
+    return 'Material digital'
+def options(values, default):
+    return '<option value="">'+escape(default)+'</option>'+''.join('<option value="'+escape(v,quote=True)+'">'+escape(v)+'</option>' for v in sorted(set(values),key=str.casefold))
+rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">R$ '+escape(p['price'])+'</td></tr>' for p in visible)
+directory_page = (root/'templates/acervo.html').read_text()
+directory_page = directory_page.replace('@@ROWS@@',rows).replace('@@TYPES@@',options([public_type(p) for p in visible],'Todos os tipos')).replace('@@CATEGORIES@@',options([p['category'] for p in visible],'Todas as categorias')).replace('@@COUNT@@',str(len(visible)))
+assert '@@' not in directory_page
 if production:
-    directory_page = meta(directory_page, domain+'/acervo/', 'Catálogo de livros digitais e materiais de leitura do GEB Livros, por coleção e tema.','Acervo completo | GEB Livros',True)
+    directory_page = meta(directory_page, domain+'/acervo/', 'Consulte o acervo do GEB Livros por título, tipo, categoria e preço.','Acervo completo | GEB Livros',True)
 write('acervo/index.html', directory_page)
-write('homologacao/lps/index.html', directory_page.replace('href="../','href="../../').replace('src="../','src="../../').replace('href="https://geblivros.grupoeduardabispo.com.br/acervo/"','href="https://geblivros.grupoeduardabispo.com.br/acervo/"').replace('content="index,follow"','content="noindex,nofollow"'))
+write('homologacao/lps/index.html', directory_page.replace('href="../','href="../../').replace('src="../','src="../../').replace('content="index,follow"','content="noindex,nofollow"'))
 home = (out/'index.html').read_text()
 home = home.replace('Cada obra tem uma página própria. Escolha pelo tema, conheça a proposta editorial e acompanhe a liberação do acesso.','Encontre leituras por tema, conheça os títulos e consulte as condições de acesso.').replace('Uma livraria em expansão · GEB','Livraria digital · GEB').replace('Coleções em construção','Coleções temáticas').replace('seleção sendo organizada','Explore o acervo')
 home = home.replace('<noscript>', '<p><a href="acervo/" style="text-decoration:underline;font-weight:700">Ver índice completo de títulos</a></p><noscript>', 1)
