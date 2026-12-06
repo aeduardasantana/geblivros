@@ -405,13 +405,13 @@
   },
   "seo-para-sites-de-sucesso-077": {
     "audience": "Para empreendedores e profissionais que desejam compreender a presença orgânica na internet.",
-    "context": "Uma página precisa responder a uma necessidade real do visitante. Títulos claros, navegação acessível e informações úteis ajudam a organizar um site.",
+    "context": "A obra aborda palavras-chave, títulos, URLs, conteúdo, links e carregamento de páginas. Algumas referências tecnológicas refletem a época da edição.",
     "practice": "Revise uma página: identifique o tema central, melhore o título e confira se há links internos que facilitam a navegação.",
     "ready": true
   },
   "taticas-de-marketing-digital-078": {
     "audience": "Para empreendedores que desejam organizar ações de divulgação digital.",
-    "context": "A escolha de canais deve considerar quem se deseja alcançar, quais recursos estão disponíveis e qual resultado será acompanhado.",
+    "context": "A obra aborda autoresponder, páginas de captura, blogs e redes sociais, sistemas de afiliados e funis de vendas. É uma leitura de referência histórica; não garante resultados financeiros.",
     "practice": "Escolha um objetivo de divulgação, uma mensagem e um indicador de desempenho antes de iniciar uma campanha.",
     "ready": true
   },
@@ -467,6 +467,36 @@
     "audience": "Para pessoas interessadas em desenvolver ou comercializar materiais digitais.",
     "context": "Um infoproduto precisa atender uma necessidade específica, ter direitos de uso claros e uma oferta coerente com o que entrega.",
     "practice": "Identifique um público, valide uma necessidade e estime custos de produção e divulgação antes de lançar a oferta.",
+    "ready": true
+  },
+  "marketing-criativo-para-pequenos-negocios-098": {
+    "audience": "Para empreendedores e profissionais que desejam explorar alternativas de comunicação e prospecção.",
+    "context": "O guia aborda marketing criativo, análise de campanhas, vantagens e limitações para pequenos negócios, público-alvo e relação entre investimento e esforço.",
+    "practice": "Explore indicações, prospecção e comunicação visual; compare o custo e o esforço de cada ação antes de investir.",
+    "ready": true
+  },
+  "taticas-de-seo-e-experiencia-do-visitante-099": {
+    "audience": "Para quem administra sites e deseja compreender a relação entre conteúdo, estrutura e experiência do visitante.",
+    "context": "A leitura propõe observar o site pela perspectiva do usuário, avaliar a navegação e a estrutura das páginas e oferecer informações úteis. O texto original remete a tendências de 2017; não é um manual atualizado de algoritmos.",
+    "practice": "Revise menus, páginas de produtos e caminhos internos. Identifique onde o visitante pode encontrar dificuldades.",
+    "ready": true
+  },
+  "sucesso-no-marketing-por-e-mail-100": {
+    "audience": "Para empreendedores que querem planejar campanhas de e-mail e desenvolver relacionamento com seu público.",
+    "context": "O guia apresenta objetivos de campanha, formação de listas, segmentação, estrutura das mensagens, chamadas para ação e indicadores de desempenho. O conjunto inclui um checklist, a ser revisado antes da entrega.",
+    "practice": "Defina um objetivo, organize uma lista com base legal adequada, crie uma mensagem relevante e acompanhe os resultados. Respeite o descadastramento e a privacidade.",
+    "ready": true
+  },
+  "pagina-de-vendas-eficaz-101": {
+    "audience": "Para profissionais e empreendedores que desejam estruturar páginas de apresentação comercial.",
+    "context": "O material discute a função das manchetes, a organização e a apresentação dos elementos de uma página de vendas. A proposta é tornar a comunicação da oferta mais compreensível.",
+    "practice": "Revise a manchete, a clareza dos benefícios e a sequência das informações. Evite promessas que não possam ser sustentadas.",
+    "ready": true
+  },
+  "seu-primeiro-site-de-membros-102": {
+    "audience": "Para quem deseja compreender os fundamentos de um site de associação ou comunidade de conteúdo.",
+    "context": "O livro aborda pesquisa de nicho, plataformas de associação, domínio, hospedagem, meios de pagamento, organização de conteúdo, aquisição e retenção de membros. As ferramentas citadas refletem a época da edição.",
+    "practice": "Defina o público, o conteúdo recorrente e os recursos necessários antes de escolher uma plataforma. Compare opções atuais de tecnologia.",
     "ready": true
   }
 }

@@ -563,6 +563,36 @@ const offers = {
     "enabled": false,
     "url": "",
     "price": "R$ 14,90"
+  },
+  "marketing-criativo-para-pequenos-negocios-098": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "taticas-de-seo-e-experiencia-do-visitante-099": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "sucesso-no-marketing-por-e-mail-100": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "pagina-de-vendas-eficaz-101": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "seu-primeiro-site-de-membros-102": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
   }
 };
 const slug = document.body.dataset.product;
