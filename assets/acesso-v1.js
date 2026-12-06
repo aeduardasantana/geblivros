@@ -523,5 +523,5 @@ document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent =
 document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = 'Preço do material';});
 document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Oferta em preparação. O link de acesso ainda não foi liberado.';});
 document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso será liberado assim que o arquivo e as condições de distribuição forem validados.';});
-document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'PRÉVIA EDITORIAL · Acesso em preparação';});
+document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
 })();

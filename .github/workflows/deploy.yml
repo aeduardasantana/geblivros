@@ -1,32 +1,46 @@
 name: Deploy Locaweb
-
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
-
+permissions:
+  contents: read
+concurrency:
+  group: geblivros-production
+  cancel-in-progress: false
 jobs:
-  ftp-deploy:
-    name: Deploy para public_html/geblivros
+  production:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Enviar arquivos para a Locaweb
+      - uses: actions/checkout@v4
+      - name: Validar frontend e preparar produção
+        run: |
+          node --check assets/catalogo-v1.js
+          node --check assets/catalogo-ui.js
+          node --check assets/acesso-v1.js
+          python3 -m pip install --disable-pip-version-check Pillow
+          python3 scripts/validar-preview.py --production
+      - name: Publicar frontend definitivo
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.HOST }}
           username: ${{ secrets.USER }}
           password: ${{ secrets.PASS }}
-          local-dir: ./
+          local-dir: ./production-build/
           server-dir: ./public_html/geblivros/
+          state-name: .ftp-deploy-production-v1.json
           dangerous-clean-slate: false
           exclude: |
             **/.git*
-            **/.git*/**
-            **/node_modules/**
-            .github/**
-            README.md
+            previa-v1/**
+            **/.ftp-deploy-preview-v1.json
+      - name: Auditar publicação HTTP
+        run: |
+          set -e
+          for path in index.html acervo/index.html sitemap.xml robots.txt assets/geb-livros.png livro/financas-da-familia-em-ordem/index.html livro/conversas-que-aproximam-001/index.html; do
+            curl --fail --silent --show-error --retry 3 --max-time 30 "https://geblivros.grupoeduardabispo.com.br/$path?v=$GITHUB_SHA" -o /tmp/geb-check
+            cmp "production-build/$path" /tmp/geb-check
+          done
+          curl --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/ -o /tmp/geb-preview
+          grep -q 'catalogGrid' /tmp/geb-preview

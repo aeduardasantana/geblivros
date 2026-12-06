@@ -21,6 +21,7 @@ jobs:
           node --check assets/acesso-v1.js
           python3 -m pip install --disable-pip-version-check Pillow
           python3 scripts/validar-preview.py
+          python3 scripts/validar-preview.py --production
       - name: Publicar prévia isolada na Locaweb
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
