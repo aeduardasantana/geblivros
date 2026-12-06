@@ -91,24 +91,66 @@ def meta(content, canonical, description, title, indexed):
     return content.replace('</head>', tags+'</head>', 1)
 def card(p, prefix):
     return '<li><a href="'+prefix+'livro/'+p['slug']+'/">'+escape(p['title'])+'</a> · '+escape(p['category'])+' · R$ '+escape(p['price'])+'</li>'
+
+# Copy pública: conteúdo comercial estável; bastidores permanecem na governança.
+editorial = json.loads((root/'config/copy-publica.json').read_text())
+assert set(editorial) == {p['slug'] for p in data}
+def public_copy(content, p):
+    c = editorial[p['slug']]
+    title = escape(p['title'])
+    if p['id'] == 'GBL-CAND-031':
+        content = content.replace('Repensando o casamento em crise — edição a conferir',p['title'])
+    content = content.replace('Capa conceitual:', 'Capa de').replace('PRÉVIA EDITORIAL · Acesso em preparação','DISPONÍVEL EM BREVE').replace('GEB Livros · Prévia editorial','GEB Livros · Acervo digital')
+    content = content.replace('Oferta em preparação. O link de acesso ainda não foi liberado.','Este material estará disponível em breve. Não há cobrança neste momento.')
+    content = re.sub(r'(<p data-access-faq>)[^<]*(</p>)', r'\g<1>O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.\g<2>', content)
+    content = re.sub(r'<div class="badges">.*?</div>', '<div class="badges"><span>MATERIAL DIGITAL</span><span>GEB LIVROS</span></div>', content, count=1)
+    content = re.sub(r'<details><summary>Qual é (?:a origem do conteúdo|o material de referência)\?</summary>.*?</details>', '<details><summary>Como entro em contato com o GEB Livros?</summary><p>Envie sua mensagem para <a href="mailto:contato@grupoeduardabispo.com.br">contato@grupoeduardabispo.com.br</a>.</p></details>', content, flags=re.S)
+    if c.get('verified'):
+        content = content.replace('Uma apresentação dos assuntos identificados no material original.','Conheça os principais temas abordados nesta leitura.').replace('O original inclui folha de acompanhamento do orçamento e lista de tarefas.','O guia apresenta uma folha de acompanhamento do orçamento e uma lista de tarefas.').replace('presentes no original','').replace('Material previsto','Material digital').replace('Conteúdo identificado','Temas da leitura').replace('Publicação responsável','Disponibilidade').replace('Versão final e condições de acesso serão informadas antes da venda.','A condição de acesso é indicada no botão desta página.').replace('Formato e versão final em conferência','Leitura digital').replace('nesta oferta inicial','').replace('Exemplo ilustrativo de aplicação; não é um planner incluído','Exemplo de aplicação: quatro perguntas para organizar uma meta')
+        content = re.sub(r'<small>[^<]*</small>', '', content, count=1)
+    else:
+        a,ctx,pr = (escape(c[k]) for k in ('audience','context','practice'))
+        content = re.sub(r'<p class="lead">.*?</p>', '<p class="lead">'+a+'</p>', content, count=1, flags=re.S)
+        # Identifica explicitamente os textos novos como conteúdo da própria página,
+        # não como capítulos ou recursos comprovadamente presentes no livro.
+        content = re.sub(r'<div class="copy"><p>Uma leitura pode abrir espaço.*?</div>', '<div class="copy"><p>'+ctx+'</p><p>'+a+'</p></div>', content, count=1, flags=re.S)
+        content = content.replace('O CONTEÚDO','A LEITURA').replace('Direção editorial proposta','Sobre o tema').replace('Os eixos abaixo orientam a futura apresentação comercial. A conferência do original determinará os entregáveis e o sumário definitivos.','Uma reflexão do GEB Livros para aproximar o tema das escolhas do cotidiano.')
+        grid = '<div class="grid-four"><article><b>01 / REFLEXÃO</b><h3>O que considerar</h3><p>'+ctx+'</p></article><article><b>02 / APLICAÇÃO</b><h3>Uma atitude possível</h3><p>'+pr+'</p></article></div>'
+        content,n = re.subn(r'<div class="grid-four">.*?</div>', lambda m:grid, content, count=1, flags=re.S)
+        assert n==1, p['slug']
+        content = content.replace('Material em avaliação. Não promete resultados, não substitui orientação profissional e não inclui ferramentas adicionais ainda não verificadas.','A leitura oferece uma oportunidade de reflexão. Não constitui atendimento individual, nem garante resultados.')
+        content = re.sub(r'<div class="editorial-status">.*?</div>','',content,count=1,flags=re.S)
+        content = re.sub(r'<div class="offer-list">.*?</div></div>', '<div class="offer-list"><div>Material digital</div><div>Conheça a condição de acesso no botão</div></div>',content,count=1,flags=re.S)
+        content = content.replace('<h2>Leia com <em>discernimento.</em></h2>','<h2>Para quem é <em>esta leitura?</em></h2>').replace('A leitura oferece uma oportunidade de reflexão. Não constitui atendimento individual, nem garante resultados.',a+' A leitura não substitui orientação profissional quando necessária.')
+    content = content.replace('Voltar às prévias','Voltar ao acervo').replace('../../homologacao/lps/','../../acervo/')
+    return content
+
 groups = {}
 for p in data:
+    if p['id'] == 'GBL-CAND-031': continue
     groups.setdefault(p['collection'], []).append(p)
 directory = ''.join('<section><h2>'+escape(k)+'</h2><ul>'+''.join(card(p,'../') for p in sorted(v,key=lambda x:x['title'].casefold()))+'</ul></section>' for k,v in sorted(groups.items()))
-directory_page = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Catálogo de leituras do GEB Livros, organizado por coleção."><title>Acervo completo | GEB Livros</title><style>body{max-width:950px;margin:0 auto;padding:30px 20px;background:#f7f2ea;color:#0d1020;font:16px/1.65 Arial,sans-serif}a{color:inherit}h1{font:700 42px Georgia,serif}li{padding:5px 0}section{margin:32px 0}img{width:145px}a:focus-visible{outline:3px solid #8474ff}</style></head><body><header><a href="../"><img src="../assets/geb-livros.png" alt="GEB Livros"></a></header><main><h1>Acervo completo</h1><p>Explore nossas coleções. Os materiais estão em preparação; consulte cada página para conhecer sua proposta e condição de acesso.</p>'+directory+'</main><footer><a href="../">Voltar à livraria</a></footer></body></html>'
+directory_page = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Catálogo de leituras do GEB Livros, organizado por coleção."><title>Acervo completo | GEB Livros</title><style>body{max-width:950px;margin:0 auto;padding:30px 20px;background:#f7f2ea;color:#0d1020;font:16px/1.65 Arial,sans-serif}a{color:inherit}h1{font:700 42px Georgia,serif}li{padding:5px 0}section{margin:32px 0}img{width:145px}a:focus-visible{outline:3px solid #8474ff}</style></head><body><header><a href="../"><img src="../assets/geb-livros.png" alt="GEB Livros"></a></header><main><h1>Acervo completo</h1><p>Explore nossas coleções. Conheça nossos títulos, seus temas, preços e condições de acesso.</p>'+directory+'</main><footer><a href="../">Voltar à livraria</a></footer></body></html>'
 if production:
     directory_page = meta(directory_page, domain+'/acervo/', 'Catálogo de livros digitais e materiais de leitura do GEB Livros, por coleção e tema.','Acervo completo | GEB Livros',True)
 write('acervo/index.html', directory_page)
+write('homologacao/lps/index.html', directory_page.replace('href="../','href="../../').replace('href="https://geblivros.grupoeduardabispo.com.br/acervo/"','href="https://geblivros.grupoeduardabispo.com.br/acervo/"').replace('content="index,follow"','content="noindex,nofollow"'))
 home = (out/'index.html').read_text()
+home = home.replace('Cada obra tem uma página própria. Escolha pelo tema, conheça a proposta editorial e acompanhe a liberação do acesso.','Encontre leituras por tema, conheça os títulos e consulte as condições de acesso.').replace('Uma livraria em expansão · GEB','Livraria digital · GEB').replace('Coleções em construção','Coleções temáticas').replace('seleção sendo organizada','Explore o acervo')
 home = home.replace('<noscript>', '<p><a href="acervo/" style="text-decoration:underline;font-weight:700">Ver índice completo de títulos</a></p><noscript>', 1)
+home = re.sub(r'Ambiente de homologação: .*?Os materiais estão em preparação e serão disponibilizados em breve\.', 'Explore nossos títulos. Novos materiais serão disponibilizados em breve.', home, count=1)
 if production:
     home = re.sub(r'Ambiente de homologação: .*?Os materiais estão em preparação e serão disponibilizados em breve\.', 'Acervo em expansão. Os materiais estão em preparação e serão disponibilizados em breve.',home,count=1)
     home = meta(home,domain+'/', 'GEB Livros: explore livros digitais e materiais sobre relacionamentos, desenvolvimento pessoal, finanças, liderança e espiritualidade.', 'GEB Livros | Leitura que move ideias',True)
     home = home.replace('homologacao/lps/','acervo/')
 write('index.html',home)
 for p in data:
+    cover = out/'assets'/'capas'/(p['slug']+'.svg')
+    svg = cover.read_text().replace('PROPOSTA EDITORIAL','GEB LIVROS').replace('CAPA CONCEITUAL','GEB LIVROS')
+    svg = re.sub(r'<text[^>]*>GBL-(?:CAND|LEG)-\d+</text>','',svg)
+    cover.write_text(svg)
     rel = 'livro/'+p['slug']+'/index.html'
-    content = (out/rel).read_text()
+    content = public_copy((out/rel).read_text(), p)
     matches = [q for q in data if q['slug'] != p['slug'] and not q.get('duplicate') and q['category']==p['category']]
     matches.sort(key=lambda q:(q['slug'] not in indexable,q['title'].casefold()))
     if not matches:
@@ -117,7 +159,7 @@ for p in data:
     content = content.replace('</main>',related+'</main>',1).replace('../../homologacao/lps/','../../acervo/').replace('Voltar às prévias','Voltar ao acervo')
     if production:
         content = content.replace('PRÉVIA EDITORIAL · Acesso em preparação','DISPONÍVEL EM BREVE').replace('GEB Livros · Prévia editorial','GEB Livros · Acervo digital')
-        desc = p['title']+' — '+p['hook']+' Conheça a proposta de leitura e acompanhe a disponibilização no GEB Livros.'
+        desc = p['title']+' — '+p['hook']+' Conheça este título e acompanhe sua disponibilidade no GEB Livros.'
         content = meta(content,domain+'/livro/'+p['slug']+'/',desc,p['title']+' | GEB Livros',p['slug'] in indexable)
     write(rel,content)
 if production:
@@ -142,6 +184,8 @@ class Links(HTMLParser):
 for path in out.rglob('*.html'):
     parser = Links()
     parser.feed(path.read_text())
+    if path.parent.parent.name == 'livro' and path.parent.name != 'modelo':
+        assert not re.search(r'proposta editorial|eixo proposto|a confirmar|em conferência|catálogo legado|preço proposto|edição a conferir|arquivo a localizar|direitos de distribuição aguardam', path.read_text(), flags=re.I), (path, 'jargão interno na copy pública')
     for link in parser.links:
         u = urlsplit(link)
         if u.scheme or u.netloc or not u.path: continue

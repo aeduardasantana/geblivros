@@ -521,7 +521,7 @@ document.querySelectorAll('[data-access]').forEach(node => {
 });
 document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = offer.price;});
 document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = 'Preço do material';});
-document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Oferta em preparação. O link de acesso ainda não foi liberado.';});
-document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso será liberado assim que o arquivo e as condições de distribuição forem validados.';});
+document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
+document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});
 document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
 })();
