@@ -1,5 +1,6 @@
 from pathlib import Path
-import json, re, shutil
+import json, re, shutil, base64, io
+from PIL import Image, ImageDraw, ImageFont
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import xml.etree.ElementTree as ET
@@ -28,6 +29,42 @@ for path in paths:
     dest = out/path
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(root/path, dest)
+# Normalizar a marca na cópia de publicação, sem modificar o original.
+logo = out/'assets/geb-livros.png'
+raw = logo.read_bytes()
+candidates = [raw]
+try:
+    candidate = raw.strip()
+    if candidate.startswith(b'data:image/'):
+        candidate = candidate.split(b',', 1)[1]
+    candidates.append(base64.b64decode(b''.join(candidate.split()), validate=True))
+except (ValueError, IndexError):
+    pass
+normalized = None
+for candidate in candidates:
+    try:
+        with Image.open(io.BytesIO(candidate)) as im:
+            im.load()
+            normalized = im.convert('RGBA')
+            print('Marca original recuperada:', im.format, im.size)
+            break
+    except (OSError, ValueError):
+        continue
+if normalized is None:
+    print('::warning::Marca original ilegível; usando identificação tipográfica provisória, não a marca oficial.')
+    normalized = Image.new('RGBA', (720, 220), (0,0,0,0))
+    draw = ImageDraw.Draw(normalized)
+    font_dir = Path('/usr/share/fonts/truetype/dejavu')
+    bold = ImageFont.truetype(str(font_dir/'DejaVuSans-Bold.ttf'), 96)
+    serif = ImageFont.truetype(str(font_dir/'DejaVuSerif.ttf'), 80)
+    draw.rectangle((16,18,704,28), fill='#d5f75d')
+    draw.text((20,52), 'GEB', font=bold, fill='#0c1020')
+    draw.text((275,61), 'Livros', font=serif, fill='#0c1020')
+normalized.save(logo, format='PNG')
+with Image.open(logo) as verified:
+    assert verified.format == 'PNG'
+    verified.verify()
+
 class Links(HTMLParser):
     def __init__(self):
         super().__init__()
