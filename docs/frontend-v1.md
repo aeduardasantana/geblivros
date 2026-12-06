@@ -1,0 +1,81 @@
+# Frontend de homologação — GEB Livros
+
+Base: aba Produtos do Inventário Mestre, 76 registros. 3 LPs-piloto mantidas; 73 LPs de proposta editorial baseadas nos títulos e metadados, ainda não revisadas integralmente. Cada registro tem uma página HTML, capa vetorial SVG conceitual e preço comercial de teste. As 3 ofertas-piloto preservam seus preços; os demais preços são hipóteses (R$ 14,90 e R$ 19,90 para kits). Não constituem decisão final de precificação. Possível duplicidade entre 027 e 031 mantida como duas fichas de avaliação, não duas ofertas aprovadas. Não incluir PDFs, DOCX, originais, licenças, dados pessoais ou links privados no repositório público. Todos os acessos desabilitados até validação da versão de leitura e direitos. Capa vetorial é proposta, não capa final do PDF. A página inicial contém busca, filtros por coleção, ordenação e paginação. Coleções sem registros apresentam estado vazio. A produção permanece em main e não foi alterada.
+
+Registro de rotas: 
+- GBL-CAND-001 | Conversas que aproximam | /livro/conversas-que-aproximam-001/ | R$ 14,90
+- GBL-CAND-002 | Lei da atração em perspectiva | /livro/lei-da-atracao-em-perspectiva-002/ | R$ 19,90
+- GBL-CAND-003 | Encontrar uma parceria compatível | /livro/encontrar-uma-parceria-compativel-003/ | R$ 14,90
+- GBL-CAND-004 | Estilos de aprendizagem e personalidade | /livro/estilos-de-aprendizagem-e-personalidade-004/ | R$ 14,90
+- GBL-CAND-005 | Conhecer alguém para compartilhar a vida | /livro/conhecer-alguem-para-compartilhar-a-vida-005/ | R$ 14,90
+- GBL-CAND-006 | Intimidade e romance | /livro/intimidade-e-romance-006/ | R$ 14,90
+- GBL-CAND-007 | Reavivar o romance | /livro/reavivar-o-romance-007/ | R$ 14,90
+- GBL-CAND-008 | Namoro online com consciência | /livro/namoro-online-com-consciencia-008/ | R$ 14,90
+- GBL-CAND-009 | Relacionamentos amorosos | /livro/relacionamentos-amorosos-009/ | R$ 14,90
+- GBL-CAND-010 | Encontros rápidos e novas conexões | /livro/encontros-rapidos-e-novas-conexoes-010/ | R$ 14,90
+- GBL-CAND-011 | Finanças da Família em Ordem | /livro/financas-da-familia-em-ordem/ | R$ 14,90
+- GBL-CAND-012 | Preparando-se para o relacionamento certo | /livro/preparando-se-para-o-relacionamento-certo-012/ | R$ 14,90
+- GBL-CAND-013 | Relacionamentos e compatibilidade | /livro/relacionamentos-e-compatibilidade-013/ | R$ 14,90
+- GBL-CAND-014 | O discurso de casamento | /livro/o-discurso-de-casamento-014/ | R$ 14,90
+- GBL-CAND-015 | Ideias para um Dia dos Namorados memorável | /livro/ideias-para-um-dia-dos-namorados-memoravel-015/ | R$ 14,90
+- GBL-CAND-016 | Reflexões sobre crises conjugais | /livro/reflexoes-sobre-crises-conjugais-016/ | R$ 14,90
+- GBL-CAND-017 | Fazendo e mantendo amigos | /livro/fazendo-e-mantendo-amigos-017/ | R$ 14,90
+- GBL-CAND-018 | Cuidado com o relacionamento | /livro/cuidado-com-o-relacionamento-018/ | R$ 14,90
+- GBL-CAND-019 | Casamento dentro do orçamento | /livro/casamento-dentro-do-orcamento/ | R$ 14,90
+- GBL-CAND-020 | Economia no dia a dia da família | /livro/economia-no-dia-a-dia-da-familia-020/ | R$ 14,90
+- GBL-CAND-021 | Crises no casamento | /livro/crises-no-casamento-021/ | R$ 14,90
+- GBL-CAND-022 | Conexões com autenticidade | /livro/conexoes-com-autenticidade-022/ | R$ 14,90
+- GBL-CAND-023 | Confiança em si | /livro/confianca-em-si-023/ | R$ 14,90
+- GBL-CAND-024 | Economia no casamento | /livro/economia-no-casamento-024/ | R$ 14,90
+- GBL-CAND-025 | Fé e casamento | /livro/fe-e-casamento-025/ | R$ 14,90
+- GBL-CAND-026 | Férias com a família | /livro/ferias-com-a-familia-026/ | R$ 14,90
+- GBL-CAND-027 | Repensando o casamento em crise | /livro/repensando-o-casamento-em-crise-027/ | R$ 14,90
+- GBL-CAND-028 | Como convidar alguém para sair | /livro/como-convidar-alguem-para-sair-028/ | R$ 14,90
+- GBL-CAND-029 | Depois do término | /livro/depois-do-termino-029/ | R$ 14,90
+- GBL-CAND-030 | Começando a namorar | /livro/comecando-a-namorar-030/ | R$ 14,90
+- GBL-CAND-031 | Repensando o casamento em crise — edição a conferir | /livro/repensando-o-casamento-em-crise-edicao-a-conferir-031/ | R$ 14,90
+- GBL-CAND-032 | Guarda de filhos: pontos de atenção | /livro/guarda-de-filhos-pontos-de-atencao-032/ | R$ 14,90
+- GBL-CAND-033 | Amor incondicional | /livro/amor-incondicional-033/ | R$ 14,90
+- GBL-CAND-034 | Desejos e escolhas | /livro/desejos-e-escolhas-034/ | R$ 19,90
+- GBL-CAND-035 | A arte de fazer um convite | /livro/a-arte-de-fazer-um-convite-035/ | R$ 14,90
+- GBL-CAND-036 | Conexão e atração | /livro/conexao-e-atracao-036/ | R$ 14,90
+- GBL-CAND-037 | Amor e relacionamentos | /livro/amor-e-relacionamentos-037/ | R$ 14,90
+- GBL-CAND-038 | Encontros online em cinco etapas | /livro/encontros-online-em-cinco-etapas-038/ | R$ 14,90
+- GBL-CAND-039 | Após o fim de uma relação | /livro/apos-o-fim-de-uma-relacao-039/ | R$ 14,90
+- GBL-CAND-040 | Você consegue | /livro/voce-consegue-040/ | R$ 19,90
+- GBL-CAND-041 | Metas em Ação | /livro/metas-em-acao/ | R$ 9,90
+- GBL-CAND-042 | O poder do pensamento positivo | /livro/o-poder-do-pensamento-positivo-042/ | R$ 14,90
+- GBL-CAND-043 | Abundância em perspectiva | /livro/abundancia-em-perspectiva-043/ | R$ 14,90
+- GBL-CAND-044 | Melhorando o estilo de vida | /livro/melhorando-o-estilo-de-vida-044/ | R$ 14,90
+- GBL-CAND-045 | Saúde mental e cotidiano | /livro/saude-mental-e-cotidiano-045/ | R$ 14,90
+- GBL-CAND-046 | Linguagem corporal | /livro/linguagem-corporal-046/ | R$ 14,90
+- GBL-CAND-047 | Mente e memória | /livro/mente-e-memoria-047/ | R$ 14,90
+- GBL-CAND-048 | Reflexões sobre felicidade | /livro/reflexoes-sobre-felicidade-048/ | R$ 14,90
+- GBL-CAND-049 | Conectando etapas | /livro/conectando-etapas-049/ | R$ 14,90
+- GBL-CAND-050 | A felicidade começa com você | /livro/a-felicidade-comeca-com-voce-050/ | R$ 14,90
+- GBL-CAND-051 | Persistência no caminho para o sucesso | /livro/persistencia-no-caminho-para-o-sucesso-051/ | R$ 14,90
+- GBL-CAND-052 | Cinco etapas para refletir sobre propósito | /livro/cinco-etapas-para-refletir-sobre-proposito-052/ | R$ 14,90
+- GBL-CAND-053 | Compreendendo as emoções | /livro/compreendendo-as-emocoes-053/ | R$ 14,90
+- GBL-CAND-054 | Lidando com a raiva | /livro/lidando-com-a-raiva-054/ | R$ 14,90
+- GBL-CAND-055 | Técnicas de atenção e reflexão | /livro/tecnicas-de-atencao-e-reflexao-055/ | R$ 14,90
+- GBL-CAND-056 | Ideias de promoção e comunicação | /livro/ideias-de-promocao-e-comunicacao-056/ | R$ 14,90
+- GBL-CAND-057 | Reflexões sobre amor | /livro/reflexoes-sobre-amor-057/ | R$ 14,90
+- GBL-CAND-058 | Como falar em palco | /livro/como-falar-em-palco-058/ | R$ 14,90
+- GBL-CAND-059 | Persuasão com responsabilidade | /livro/persuasao-com-responsabilidade-059/ | R$ 14,90
+- GBL-CAND-060 | Riqueza e lei da atração em perspectiva | /livro/riqueza-e-lei-da-atracao-em-perspectiva-060/ | R$ 14,90
+- GBL-CAND-061 | Lidando com a timidez | /livro/lidando-com-a-timidez-061/ | R$ 14,90
+- GBL-CAND-062 | Entendendo a linguagem corporal | /livro/entendendo-a-linguagem-corporal-062/ | R$ 14,90
+- GBL-CAND-063 | Escrevendo seu próprio livro | /livro/escrevendo-seu-proprio-livro-063/ | R$ 14,90
+- GBL-CAND-064 | Você nasceu para vencer | /livro/voce-nasceu-para-vencer-064/ | R$ 14,90
+- GBL-CAND-065 | Mentalidade de sucesso | /livro/mentalidade-de-sucesso-065/ | R$ 14,90
+- GBL-CAND-066 | Sete reflexões para uma vida feliz | /livro/sete-reflexoes-para-uma-vida-feliz-066/ | R$ 14,90
+- GBL-CAND-067 | Saúde mental: reflexões e cuidado | /livro/saude-mental-reflexoes-e-cuidado-067/ | R$ 14,90
+- GBL-CAND-068 | Pensamento e hábitos | /livro/pensamento-e-habitos-068/ | R$ 14,90
+- GBL-CAND-069 | Ilusionismo e leitura mental | /livro/ilusionismo-e-leitura-mental-069/ | R$ 14,90
+- GBL-CAND-070 | Estratégias de liderança | /livro/estrategias-de-lideranca-070/ | R$ 14,90
+- GBL-CAND-071 | Mentalidade financeira em perspectiva | /livro/mentalidade-financeira-em-perspectiva-071/ | R$ 14,90
+- GBL-CAND-072 | Mentalidade para o sucesso | /livro/mentalidade-para-o-sucesso-072/ | R$ 14,90
+- GBL-CAND-073 | Projeto pessoal | /livro/projeto-pessoal-073/ | R$ 14,90
+- GBL-CAND-074 | Gratidão e perspectiva | /livro/gratidao-e-perspectiva-074/ | R$ 14,90
+- GBL-CAND-075 | Falar em público para iniciantes | /livro/falar-em-publico-para-iniciantes-075/ | R$ 14,90
+- GBL-CAND-076 | A magia da linguagem corporal | /livro/a-magia-da-linguagem-corporal-076/ | R$ 14,90
