@@ -789,6 +789,83 @@ const offers = {
     "url": "",
     "price": "US$ 3.99",
     "currency": "USD"
+  },
+  "status-de-super-afiliado-117": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "squidoo-basics-118": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.99",
+    "currency": "USD"
+  },
+  "sobreviver-a-recessao-119": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "sobrevivencia-no-marketing-de-rede-120": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "seja-o-dono-divulgacao-e-revenda-digital-121": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "amazon-associates-affiliate-marketing-fundamentals-122": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "amazon-associados-fundamentos-do-marketing-de-afiliados-123": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "forum-marketing-secrets-124": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "high-ticket-marketing-secrets-125": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "warrior-special-offers-secrets-126": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "ofertas-especiais-e-marketing-em-foruns-127": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;
