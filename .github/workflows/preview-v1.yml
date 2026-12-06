@@ -1,0 +1,40 @@
+name: Homologação e prévia GEB Livros
+on:
+  push:
+    branches: [dev/plataforma-v1]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: geblivros-preview-v1
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/dev/plataforma-v1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar JavaScript e preparar somente frontend
+        run: |
+          node --check assets/catalogo-v1.js
+          node --check assets/catalogo-ui.js
+          node --check assets/acesso-v1.js
+          python3 scripts/validar-preview.py
+      - name: Publicar prévia isolada na Locaweb
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.HOST }}
+          username: ${{ secrets.USER }}
+          password: ${{ secrets.PASS }}
+          local-dir: ./preview-build/
+          server-dir: ./public_html/geblivros/previa-v1/
+          state-name: .ftp-deploy-preview-v1.json
+          dangerous-clean-slate: false
+          exclude: |
+            **/.git*
+      - name: Verificar URL pública
+        run: |
+          curl --fail --silent --show-error --retry 3 --retry-delay 3 --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/ -o /tmp/preview.html
+          grep -q 'catalogGrid' /tmp/preview.html
+          curl --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/assets/catalogo-v1.js -o /tmp/catalogo.js
+          grep -q 'GBL-LEG-006' /tmp/catalogo.js
