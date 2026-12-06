@@ -12,7 +12,7 @@ data = json.loads((root/'assets/catalogo-v1.js').read_text().strip().removeprefi
 access = json.loads(re.search(r'const offers = (\{[\s\S]*?\n\});', (root/'assets/acesso-v1.js').read_text()).group(1))
 assert len(data) == 82 and len({p['slug'] for p in data}) == len(data)
 assert set(access) == {p['slug'] for p in data}
-assert all(not c['enabled'] and c['mode']=='free' and not c['url'] for c in access.values()), 'Prévia não pode liberar arquivos'
+assert all(not c['enabled'] and c['mode']=='coming_soon' and not c['url'] for c in access.values()), 'Prévia não pode liberar arquivos'
 paths = ['index.html', 'assets/geb-livros.png', 'assets/lp-v1.css', 'assets/catalogo-v1.js', 'assets/catalogo-ui.js', 'assets/acesso-v1.js', 'homologacao/lps/index.html']
 for p in data:
     slug = p['slug']
@@ -20,7 +20,7 @@ for p in data:
     html = f'livro/{slug}/index.html'
     cover = f'assets/capas/{slug}.svg'
     content = (root/html).read_text()
-    assert f'data-product="{slug}"' in content and 'GRATUITO HOJE' in content and 'noindex,nofollow' in content
+    assert f'data-product="{slug}"' in content and 'data-access' in content and 'noindex,nofollow' in content
     assert f'R$ {p["price"]}' in content and access[slug]['price'] == f'R$ {p["price"]}'
     assert cover in content
     ET.parse(root/cover)
@@ -29,6 +29,12 @@ for path in paths:
     dest = out/path
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(root/path, dest)
+    if path.startswith('livro/') and path.endswith('/index.html'):
+        content = dest.read_text()
+        content, count = re.subn(r'(<button\b[^>]*\bdata-access\b[^>]*>)[^<]*(</button>)', r'\g<1>DISPONÍVEL EM BREVE\g<2>', content)
+        assert count == 2, (path, 'CTAs esperados', count)
+        assert 'GRATUITO HOJE' not in content, (path, 'CTA antigo')
+        dest.write_text(content)
 # Normalizar a marca na cópia de publicação, sem modificar o original.
 logo = out/'assets/geb-livros.png'
 raw = logo.read_bytes()
