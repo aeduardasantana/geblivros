@@ -690,5 +690,71 @@
     "context": "The guide presents the author's views on the law of attraction, desires, action and financial aspirations. These beliefs are not established scientific laws or guarantees of wealth.",
     "practice": "Reflect on realistic goals and the concrete steps you can control.",
     "ready": true
+  },
+  "plano-de-negocios-para-empresas-na-internet-140": {
+    "audience": "Para empreendedores que desejam organizar a análise de viabilidade de um negócio digital.",
+    "context": "O modelo ABCcommerce, versão 2.4, de Dailton Felipini, apresenta sumário executivo, definição do negócio, fontes de receita, análise SWOT e planejamento empresarial.",
+    "practice": "Use o modelo para organizar perguntas sobre seu empreendimento, mercado e recursos.",
+    "ready": true
+  },
+  "think-and-grow-rich-for-internet-entrepreneurs-141": {
+    "audience": "For readers exploring mindset and business planning in internet entrepreneurship.",
+    "context": "The guide presents the author's perspective on mindset, choosing a business model, developing a skill and creating a product. It does not guarantee wealth or results.",
+    "practice": "Identify a skill, evaluate demand and outline a realistic plan.",
+    "ready": true
+  },
+  "to-kindle-or-not-to-kindle-142": {
+    "audience": "For readers interested in the process of digital self-publishing.",
+    "context": "The guide discusses preparing a manuscript, formatting, publishing and marketing a Kindle book. Platform-specific procedures reflect its original publication period.",
+    "practice": "Prepare a readable manuscript and check current publishing requirements before uploading.",
+    "ready": true
+  },
+  "para-kindle-ou-nao-kindle-143": {
+    "audience": "Para leitores interessados no processo de autopublicação digital.",
+    "context": "O guia aborda preparação do manuscrito, formatação, publicação e divulgação de livros Kindle. Os procedimentos específicos da plataforma refletem a época da edição.",
+    "practice": "Prepare um manuscrito legível e confira os requisitos atuais de publicação.",
+    "ready": true
+  },
+  "os-segredos-dos-rendimentos-recorrentes-144": {
+    "audience": "Para leitores interessados em modelos de remuneração recorrente.",
+    "context": "A edição de 2011 apresenta a perspectiva do autor sobre rendimentos recorrentes, marketing de rede, programas de afiliados e marketing na internet. Não há garantia de renda.",
+    "practice": "Analise a origem das receitas, custos, demanda real e condições de remuneração.",
+    "ready": true
+  },
+  "forum-marketing-overdrive-145": {
+    "audience": "For readers interested in the use of forums in digital marketing.",
+    "context": "The guide discusses community rules, forum selection, product knowledge and participation in discussions. Platform examples reflect its original publication period.",
+    "practice": "Read community rules, contribute relevant information and avoid unsolicited promotion.",
+    "ready": true
+  },
+  "os-segredos-de-escrever-artigos-146": {
+    "audience": "Para leitores interessados em produzir conteúdo escrito para sites e blogs.",
+    "context": "O guia aborda a escrita de artigos, sua utilização em sites, blogs e materiais digitais e sua relação com a divulgação de conteúdo. Os exemplos pertencem à época das edições consultadas.",
+    "practice": "Escolha um tema, organize uma estrutura e revise a clareza e a originalidade do texto.",
+    "ready": true
+  },
+  "the-cpa-illuminati-cost-per-action-marketing-147": {
+    "audience": "For readers interested in understanding CPA marketing models.",
+    "context": "The guide presents CPA marketing categories, network selection and promotional approaches. Some methods discussed in the original are controversial; compliance and ethical practices are essential. Earnings are not guaranteed.",
+    "practice": "Review the network's current terms, disclosure requirements and legitimate acquisition methods.",
+    "ready": true
+  },
+  "marketing-cpa-fundamentos-e-redes-148": {
+    "audience": "Para leitores interessados em compreender o modelo CPA.",
+    "context": "O guia apresenta categorias de marketing CPA, critérios de seleção de redes e abordagens de divulgação. Algumas práticas discutidas no original são controversas; a conformidade e a ética são essenciais. Não há garantia de ganhos.",
+    "practice": "Confira as regras vigentes das redes, as obrigações de transparência e os meios legítimos de divulgação.",
+    "ready": true
+  },
+  "os-nove-tipos-de-personalidade-149": {
+    "audience": "Para leitores interessados em modelos populares de personalidade.",
+    "context": "A edição de 2017 apresenta nove tipos de personalidade e reflexões sobre diferenças individuais nas relações pessoais e profissionais. Não se trata de avaliação psicológica validada.",
+    "practice": "Utilize o modelo como ponto de reflexão, evitando rótulos ou conclusões diagnósticas.",
+    "ready": true
+  },
+  "tres-etapas-do-processo-de-vendas-150": {
+    "audience": "Para leitores interessados nos fundamentos do processo comercial.",
+    "context": "Junior Resende apresenta sua perspectiva sobre etapas de venda, começando pela comunicação de pré-venda e pelas informações ao cliente. O material não garante resultados.",
+    "practice": "Explique a oferta com clareza e respeite a autonomia do cliente.",
+    "ready": true
   }
 }

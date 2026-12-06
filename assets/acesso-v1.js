@@ -908,6 +908,83 @@ const offers = {
     "url": "",
     "price": "US$ 4.99",
     "currency": "USD"
+  },
+  "plano-de-negocios-para-empresas-na-internet-140": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00",
+    "currency": "BRL"
+  },
+  "think-and-grow-rich-for-internet-entrepreneurs-141": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "to-kindle-or-not-to-kindle-142": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "para-kindle-ou-nao-kindle-143": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "os-segredos-dos-rendimentos-recorrentes-144": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "forum-marketing-overdrive-145": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "os-segredos-de-escrever-artigos-146": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-cpa-illuminati-cost-per-action-marketing-147": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "marketing-cpa-fundamentos-e-redes-148": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "os-nove-tipos-de-personalidade-149": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "tres-etapas-do-processo-de-vendas-150": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;
