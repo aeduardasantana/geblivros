@@ -79,3 +79,12 @@ Registro de rotas:
 - GBL-CAND-074 | Gratidão e perspectiva | /livro/gratidao-e-perspectiva-074/ | R$ 14,90
 - GBL-CAND-075 | Falar em público para iniciantes | /livro/falar-em-publico-para-iniciantes-075/ | R$ 14,90
 - GBL-CAND-076 | A magia da linguagem corporal | /livro/a-magia-da-linguagem-corporal-076/ | R$ 14,90
+
+## Catálogo legado
+Seis obras registradas na aba Links e referências foram adicionadas, totalizando 82 fichas, LPs e capas. Os preços são os valores registrados no inventário, não preços atuais verificados na Hotmart. As seis novas LPs são propostas baseadas em títulos, sem leitura integral. Arquivos de leitura ainda a localizar; acesso gratuito desabilitado.
+- GBL-LEG-001 | O Poder de Criar Seu Futuro | /livro/o-poder-de-criar-seu-futuro/ | R$ 27,90
+- GBL-LEG-002 | Por Que Sonhar? | /livro/por-que-sonhar/ | R$ 26,90
+- GBL-LEG-003 | A Obra do Líder | /livro/a-obra-do-lider/ | R$ 17,90
+- GBL-LEG-004 | Adoração Sem Palavras | /livro/adoracao-sem-palavras/ | R$ 18,90
+- GBL-LEG-005 | O Poder do Empoderamento | /livro/o-poder-do-empoderamento/ | R$ 19,90
+- GBL-LEG-006 | A Alegria de Sonhar | /livro/a-alegria-de-sonhar/ | R$ 25,90

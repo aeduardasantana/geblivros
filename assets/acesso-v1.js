@@ -460,6 +460,42 @@ const offers = {
     "enabled": false,
     "url": "",
     "price": "R$ 14,90"
+  },
+  "o-poder-de-criar-seu-futuro": {
+    "mode": "free",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 27,90"
+  },
+  "por-que-sonhar": {
+    "mode": "free",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 26,90"
+  },
+  "a-obra-do-lider": {
+    "mode": "free",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 17,90"
+  },
+  "adoracao-sem-palavras": {
+    "mode": "free",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 18,90"
+  },
+  "o-poder-do-empoderamento": {
+    "mode": "free",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 19,90"
+  },
+  "a-alegria-de-sonhar": {
+    "mode": "free",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 25,90"
   }
 };
 const slug = document.body.dataset.product;
