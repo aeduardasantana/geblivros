@@ -24,9 +24,10 @@ for p in data:
     content = (root/html).read_text()
     assert f'data-product="{slug}"' in content and 'data-access' in content and 'noindex,nofollow' in content
     currency = p.get('currency', 'BRL')
-    assert currency in ('BRL','USD') and (p.get('language') != 'en' or currency == 'USD'), (slug, 'moeda inválida')
+    language = p.get('language','pt-BR').split('-')[0]
+    assert currency in ('BRL','USD','EUR') and currency == {'pt':'BRL','en':'USD','es':'EUR'}.get(language,currency), (slug, 'moeda inválida')
     assert re.fullmatch(r'\d+,\d{2}',p['price']), (slug,'preço inválido')
-    raw_price = ('US$ '+p['price'].replace(',','.') if currency == 'USD' else 'R$ '+p['price'])
+    raw_price = ('US$ '+p['price'].replace(',','.') if currency == 'USD' else '€ '+p['price'] if currency == 'EUR' else 'R$ '+p['price'])
     assert raw_price in content and access[slug]['price'] == raw_price and access[slug].get('currency') == currency, (slug,'preço ou moeda divergente')
     assert cover in content
     ET.parse(root/cover)
@@ -37,7 +38,8 @@ for path in paths:
     shutil.copyfile(root/path, dest)
     if path.startswith('livro/') and path.endswith('/index.html'):
         content = dest.read_text()
-        cta = 'COMING SOON' if '<html lang="en">' in content else 'DISPONÍVEL EM BREVE'
+        lang = re.search(r'<html lang="([^"]+)"',content).group(1).split('-')[0]
+        cta = {'en':'COMING SOON','es':'PRÓXIMAMENTE'}.get(lang,'DISPONÍVEL EM BREVE')
         content, count = re.subn(r'(<button\b[^>]*\bdata-access\b[^>]*>)[^<]*(</button>)', lambda m: m.group(1)+cta+m.group(2), content)
         assert count == 2, (path, 'CTAs esperados', count)
         assert 'GRATUITO HOJE' not in content, (path, 'CTA antigo')
@@ -96,7 +98,7 @@ def meta(content, canonical, description, title, indexed):
     return content.replace('</head>', tags+'</head>', 1)
 def display_price(p):
     if p['price']=='0,00': return 'Gratuito'
-    return 'US$ '+p['price'].replace(',','.') if p.get('currency')=='USD' else 'R$ '+p['price']
+    return 'US$ '+p['price'].replace(',','.') if p.get('currency')=='USD' else '€ '+p['price'] if p.get('currency')=='EUR' else 'R$ '+p['price']
 def card(p, prefix):
     return '<li><a href="'+prefix+'livro/'+p['slug']+'/">'+escape(p['title'])+'</a> · '+escape(p['category'])+' · '+escape(display_price(p))+'</li>'
 
@@ -105,7 +107,7 @@ editorial = json.loads((root/'config/copy-publica.json').read_text())
 assert set(editorial) == {p['slug'] for p in data}
 def public_copy(content, p):
     c = editorial[p['slug']]
-    if p.get('language') == 'en': return content
+    if p.get('language','pt-BR').split('-')[0] in ('en','es'): return content
     title = escape(p['title'])
     if p['id'] == 'GBL-CAND-031':
         content = content.replace('Repensando o casamento em crise — edição a conferir',p['title'])
@@ -179,10 +181,11 @@ for p in data:
         matches = [q for q in data if q['slug'] != p['slug'] and q['collection']==p['collection'] and not q.get('duplicate')][:3]
     related = '<section class="wrap faq"><h2>Leituras relacionadas</h2><ul>'+''.join(card(q,'../../') for q in matches[:3])+'</ul><p><a href="../../acervo/" style="text-decoration:underline">Explorar todos os títulos</a></p></section>'
     if p.get('language') == 'en': related = '<section class="wrap faq"><h2>Explore the catalog</h2><p><a href="../../acervo/">View all titles</a></p></section>'
+    if p.get('language','').split('-')[0] == 'es': related = '<section class="wrap faq"><h2>Explora el catálogo</h2><p><a href="../../acervo/">Ver todos los títulos</a></p></section>'
     content = content.replace('</main>',related+'</main>',1).replace('../../homologacao/lps/','../../acervo/').replace('Voltar às prévias','Voltar ao acervo')
     if production:
         content = content.replace('PRÉVIA EDITORIAL · Acesso em preparação','DISPONÍVEL EM BREVE').replace('GEB Livros · Prévia editorial','GEB Livros · Acervo digital')
-        desc = p['title']+' — '+p['hook']+(' Explore this title at GEB Livros.' if p.get('language') == 'en' else ' Conheça este título e acompanhe sua disponibilidade no GEB Livros.')
+        desc = p['title']+' — '+p['hook']+(' Explore this title at GEB Livros.' if p.get('language') == 'en' else ' Descubre este título en GEB Livros.' if p.get('language','').split('-')[0]=='es' else ' Conheça este título e acompanhe sua disponibilidade no GEB Livros.')
         content = meta(content,domain+'/livro/'+p['slug']+'/',desc,p['title']+' | GEB Livros',p['slug'] in indexable)
     write(rel,content)
 if production:

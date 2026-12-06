@@ -760,11 +760,12 @@ const slug = document.body.dataset.product;
 const offer = offers[slug];
 if (!offer) return;
 const free = offer.mode === 'free';
-const en = document.documentElement.lang === 'en';
+const lang = document.documentElement.lang.split('-')[0];
+const en = lang === 'en', es = lang === 'es';
 let url = null;
 try { const candidate = new URL(offer.url); if (candidate.protocol === 'https:') url = candidate.href; } catch (_) {}
 const active = offer.enabled === true && url !== null && ['free','paid'].includes(offer.mode);
-const caption = en ? (!active ? 'COMING SOON' : free ? 'FREE ACCESS' : 'ACCESS NOW') : (!active ? 'DISPONÍVEL EM BREVE' : free ? 'GRATUITO HOJE' : 'ACESSAR AGORA');
+const caption = es ? (!active ? 'PRÓXIMAMENTE' : free ? 'ACCESO GRATUITO' : 'ACCEDER AHORA') : en ? (!active ? 'COMING SOON' : free ? 'FREE ACCESS' : 'ACCESS NOW') : (!active ? 'DISPONÍVEL EM BREVE' : free ? 'GRATUITO HOJE' : 'ACESSAR AGORA');
 document.querySelectorAll('[data-access]').forEach(node => {
   node.textContent = caption;
   if (active) {
@@ -777,9 +778,9 @@ document.querySelectorAll('[data-access]').forEach(node => {
     node.replaceWith(a);
   } else { node.disabled = true; }
 });
-document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = /^(?:R\$|US\$) 0[,.]00$/.test(offer.price) ? (en ? 'Free' : 'Gratuito') : offer.price;});
-document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = en ? 'Price' : 'Preço do material';});
-document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = en ? (active ? (free ? 'Free access.' : 'Continue to checkout.') : 'This title is coming soon. No payment is being collected.') : active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
-document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = en ? (active ? (free ? 'Select FREE ACCESS to open the book.' : 'Select ACCESS NOW to continue.') : 'Access is not yet available. Check this page for availability.') : active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});
-document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = en ? (active ? (free ? 'Free access' : 'Available') : 'COMING SOON') : active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
+document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = /^(?:R\$|US\$|€) 0[,.]00$/.test(offer.price) ? (en ? 'Free' : es ? 'Gratis' : 'Gratuito') : offer.price;});
+document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = en ? 'Price' : es ? 'Precio' : 'Preço do material';});
+document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = es ? (active ? (free ? 'Acceso gratuito.' : 'Continúa al pago.') : 'Este título estará disponible próximamente. No se está cobrando ningún importe.') : en ? (active ? (free ? 'Free access.' : 'Continue to checkout.') : 'This title is coming soon. No payment is being collected.') : active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
+document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = es ? (active ? (free ? 'Selecciona ACCESO GRATUITO para abrir el libro.' : 'Selecciona ACCEDER AHORA para continuar.') : 'El acceso aún no está disponible. Consulta esta página para conocer la disponibilidad.') : en ? (active ? (free ? 'Select FREE ACCESS to open the book.' : 'Select ACCESS NOW to continue.') : 'Access is not yet available. Check this page for availability.') : active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});
+document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = es ? (active ? (free ? 'Acceso gratuito' : 'Disponible') : 'PRÓXIMAMENTE') : en ? (active ? (free ? 'Free access' : 'Available') : 'COMING SOON') : active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
 })();
