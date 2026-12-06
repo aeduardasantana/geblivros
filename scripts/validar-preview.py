@@ -33,7 +33,8 @@ for path in paths:
     shutil.copyfile(root/path, dest)
     if path.startswith('livro/') and path.endswith('/index.html'):
         content = dest.read_text()
-        content, count = re.subn(r'(<button\b[^>]*\bdata-access\b[^>]*>)[^<]*(</button>)', r'\g<1>DISPONÍVEL EM BREVE\g<2>', content)
+        cta = 'COMING SOON' if '<html lang="en">' in content else 'DISPONÍVEL EM BREVE'
+        content, count = re.subn(r'(<button\b[^>]*\bdata-access\b[^>]*>)[^<]*(</button>)', lambda m: m.group(1)+cta+m.group(2), content)
         assert count == 2, (path, 'CTAs esperados', count)
         assert 'GRATUITO HOJE' not in content, (path, 'CTA antigo')
         dest.write_text(content)
@@ -90,13 +91,14 @@ def meta(content, canonical, description, title, indexed):
     tags = '<link rel="canonical" href="'+canonical+'"><meta property="og:type" content="website"><meta property="og:title" content="'+escape(title, quote=True)+'"><meta property="og:description" content="'+escape(description, quote=True)+'"><meta property="og:url" content="'+canonical+'">'
     return content.replace('</head>', tags+'</head>', 1)
 def card(p, prefix):
-    return '<li><a href="'+prefix+'livro/'+p['slug']+'/">'+escape(p['title'])+'</a> · '+escape(p['category'])+' · R$ '+escape(p['price'])+'</li>'
+    return '<li><a href="'+prefix+'livro/'+p['slug']+'/">'+escape(p['title'])+'</a> · '+escape(p['category'])+' · '+('Gratuito' if p['price']=='0,00' else 'R$ '+escape(p['price']))+'</li>'
 
 # Copy pública: conteúdo comercial estável; bastidores permanecem na governança.
 editorial = json.loads((root/'config/copy-publica.json').read_text())
 assert set(editorial) == {p['slug'] for p in data}
 def public_copy(content, p):
     c = editorial[p['slug']]
+    if p.get('language') == 'en': return content
     title = escape(p['title'])
     if p['id'] == 'GBL-CAND-031':
         content = content.replace('Repensando o casamento em crise — edição a conferir',p['title'])
@@ -136,7 +138,7 @@ def public_type(p):
     return 'Material digital'
 def options(values, default):
     return '<option value="">'+escape(default)+'</option>'+''.join('<option value="'+escape(v,quote=True)+'">'+escape(v)+'</option>' for v in sorted(set(values),key=str.casefold))
-rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">R$ '+escape(p['price'])+'</td></tr>' for p in visible)
+rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">'+('Gratuito' if p['price']=='0,00' else 'R$ '+escape(p['price']))+'</td></tr>' for p in visible)
 directory_page = (root/'templates/acervo.html').read_text()
 directory_page = directory_page.replace('@@ROWS@@',rows).replace('@@TYPES@@',options([public_type(p) for p in visible],'Todos os tipos')).replace('@@CATEGORIES@@',options([p['category'] for p in visible],'Todas as categorias')).replace('@@COUNT@@',str(len(visible)))
 assert '@@' not in directory_page
@@ -167,10 +169,11 @@ for p in data:
     if not matches:
         matches = [q for q in data if q['slug'] != p['slug'] and q['collection']==p['collection'] and not q.get('duplicate')][:3]
     related = '<section class="wrap faq"><h2>Leituras relacionadas</h2><ul>'+''.join(card(q,'../../') for q in matches[:3])+'</ul><p><a href="../../acervo/" style="text-decoration:underline">Explorar todos os títulos</a></p></section>'
+    if p.get('language') == 'en': related = '<section class="wrap faq"><h2>Explore the catalog</h2><p><a href="../../acervo/">View all titles</a></p></section>'
     content = content.replace('</main>',related+'</main>',1).replace('../../homologacao/lps/','../../acervo/').replace('Voltar às prévias','Voltar ao acervo')
     if production:
         content = content.replace('PRÉVIA EDITORIAL · Acesso em preparação','DISPONÍVEL EM BREVE').replace('GEB Livros · Prévia editorial','GEB Livros · Acervo digital')
-        desc = p['title']+' — '+p['hook']+' Conheça este título e acompanhe sua disponibilidade no GEB Livros.'
+        desc = p['title']+' — '+p['hook']+(' Explore this title at GEB Livros.' if p.get('language') == 'en' else ' Conheça este título e acompanhe sua disponibilidade no GEB Livros.')
         content = meta(content,domain+'/livro/'+p['slug']+'/',desc,p['title']+' | GEB Livros',p['slug'] in indexable)
     write(rel,content)
 if production:

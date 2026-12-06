@@ -502,7 +502,7 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90"
+    "price": "R$ 0,00"
   },
   "taticas-de-marketing-digital-078": {
     "mode": "coming_soon",
@@ -611,16 +611,53 @@ const offers = {
     "enabled": false,
     "url": "",
     "price": "R$ 14,90"
+  },
+  "squeeze-page-secrets-106": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "show-de-conversoes-107": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00"
+  },
+  "dicas-valiosas-para-promover-seu-site-108": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00"
+  },
+  "sua-empresa-na-internet-109": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00"
+  },
+  "os-segredos-da-criacao-de-videos-110": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00"
+  },
+  "guia-pratico-marketing-internet-pequenas-empresas-111": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 0,00"
   }
 };
 const slug = document.body.dataset.product;
 const offer = offers[slug];
 if (!offer) return;
 const free = offer.mode === 'free';
+const en = document.documentElement.lang === 'en';
 let url = null;
 try { const candidate = new URL(offer.url); if (candidate.protocol === 'https:') url = candidate.href; } catch (_) {}
 const active = offer.enabled === true && url !== null && ['free','paid'].includes(offer.mode);
-const caption = !active ? 'DISPONÍVEL EM BREVE' : free ? 'GRATUITO HOJE' : 'ACESSAR AGORA';
+const caption = en ? (!active ? 'COMING SOON' : free ? 'FREE ACCESS' : 'ACCESS NOW') : (!active ? 'DISPONÍVEL EM BREVE' : free ? 'GRATUITO HOJE' : 'ACESSAR AGORA');
 document.querySelectorAll('[data-access]').forEach(node => {
   node.textContent = caption;
   if (active) {
@@ -633,9 +670,9 @@ document.querySelectorAll('[data-access]').forEach(node => {
     node.replaceWith(a);
   } else { node.disabled = true; }
 });
-document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = offer.price;});
-document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = 'Preço do material';});
-document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
-document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});
-document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
+document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = offer.price === 'R$ 0,00' ? (en ? 'Free' : 'Gratuito') : offer.price;});
+document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = en ? 'Price' : 'Preço do material';});
+document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = en ? (active ? (free ? 'Free access.' : 'Continue to checkout.') : 'This title is coming soon. No payment is being collected.') : active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
+document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = en ? (active ? (free ? 'Select FREE ACCESS to open the book.' : 'Select ACCESS NOW to continue.') : 'Access is not yet available. Check this page for availability.') : active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});
+document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = en ? (active ? (free ? 'Free access' : 'Available') : 'COMING SOON') : active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
 })();

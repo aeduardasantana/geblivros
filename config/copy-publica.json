@@ -516,5 +516,41 @@
     "context": "O material discute seleção de canais, regras de uso de plataformas, dedicação de tempo e relacionamento com potenciais clientes. As referências a serviços e números de usuários pertencem à época da edição.",
     "practice": "Escolha canais compatíveis com o público e sua capacidade de produzir conteúdo. Confira as regras vigentes antes de divulgar ofertas.",
     "ready": true
+  },
+  "squeeze-page-secrets-106": {
+    "audience": "For entrepreneurs and marketers interested in permission-based email lists.",
+    "context": "This English-language guide explores opt-in lists, landing pages and email marketing. It discusses audience building and communicating offers. Some examples reflect the period of publication.",
+    "practice": "Identify a relevant benefit, explain what subscribers will receive, and respect privacy and unsubscribe requests.",
+    "ready": true
+  },
+  "show-de-conversoes-107": {
+    "audience": "Para leitores interessados em planejamento e monetização de blogs.",
+    "context": "Anderson Luiz Chipak apresenta práticas de planejamento e acompanhamento de conversões, a partir de sua experiência e de contribuições da blogosfera. Referências comerciais pertencem à época da publicação.",
+    "practice": "Defina uma ação relevante no site e acompanhe quantas visitas resultam nela. Não presuma ganhos garantidos.",
+    "ready": true
+  },
+  "dicas-valiosas-para-promover-seu-site-108": {
+    "audience": "Para quem deseja conhecer estratégias de divulgação de sites.",
+    "context": "Reynaldo Mello aborda domínio, presença na internet, SEO, links, redes sociais, ferramentas de busca e e-mail marketing. A obra é de 2013 e algumas ferramentas citadas mudaram desde então.",
+    "practice": "Organize os canais de divulgação e revise a utilidade das páginas para seus visitantes.",
+    "ready": true
+  },
+  "sua-empresa-na-internet-109": {
+    "audience": "Para empreendedores interessados na história e nos fundamentos dos negócios digitais.",
+    "context": "Mario Persona reúne reflexões sobre empresas e internet, com texto escrito inicialmente em 1999 e edição de 2005. A leitura oferece perspectiva histórica sobre decisões empresariais na web.",
+    "practice": "Identifique quais questões de organização, relacionamento com clientes e processos continuam pertinentes ao seu negócio.",
+    "ready": true
+  },
+  "os-segredos-da-criacao-de-videos-110": {
+    "audience": "Para quem deseja conhecer etapas de planejamento de conteúdo audiovisual.",
+    "context": "O material de 2013 apresenta ideias para selecionar temas, preparar e criar vídeos destinados à comunicação digital. As referências tecnológicas refletem o período de publicação.",
+    "practice": "Defina o tema, a mensagem e o roteiro antes de gravar. Avalie o equipamento necessário e revise a clareza do resultado.",
+    "ready": true
+  },
+  "guia-pratico-marketing-internet-pequenas-empresas-111": {
+    "audience": "Para proprietários de pequenos negócios interessados em fundamentos de marketing na internet.",
+    "context": "Guia de Cláudio Torres dedicado ao marketing digital de pequenas empresas. Trata-se de uma leitura de referência, cujas ferramentas e exemplos devem ser considerados no contexto da edição.",
+    "practice": "Defina o público, organize os canais e acompanhe os resultados de suas ações de comunicação.",
+    "ready": true
   }
 }

@@ -1,0 +1,3 @@
+# Diretriz de idiomas e gratuidade
+
+LP no idioma do arquivo. Squeeze Page Secrets em inglês, inclusive CTA COMING SOON. Materiais de distribuição livre/gratuita: preço zero, rótulo Gratuito; sem acesso até condições específicas atendidas. Show de Conversões exige comunicação ao autor; Mario Persona, Reynaldo Mello, Cláudio Torres e Sérgio Cruz: preservar autoria e conteúdo. Vídeos: proibição expressa de venda, distribuição gratuita ainda não comprovada, não entregar até confirmação. Nenhum arquivo original divulgado. Todas as novas rotas seguem noindex até revisão. Rodapé minimalista nas LPs. Preço de Squeeze Page Secrets R$ 14,90; manutenção dos demais preços, exceto SEO para sites de sucesso, agora gratuito. Não implica validação jurídica final.
