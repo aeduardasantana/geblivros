@@ -754,6 +754,41 @@ const offers = {
     "url": "",
     "price": "R$ 0,00",
     "currency": "BRL"
+  },
+  "web-vencedor-vendas-pela-internet-112": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "mentoria-e-lideranca-de-equipes-113": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "vendas-online-e-gestao-de-pedidos-114": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 19,90",
+    "currency": "BRL"
+  },
+  "networking-profissional-115": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "offline-super-cash-service-business-fundamentals-116": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
   }
 };
 const slug = document.body.dataset.product;

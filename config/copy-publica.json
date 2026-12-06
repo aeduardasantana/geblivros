@@ -552,5 +552,35 @@
     "context": "Guia de Cláudio Torres dedicado ao marketing digital de pequenas empresas. Trata-se de uma leitura de referência, cujas ferramentas e exemplos devem ser considerados no contexto da edição.",
     "practice": "Defina o público, organize os canais e acompanhe os resultados de suas ações de comunicação.",
     "ready": true
+  },
+  "web-vencedor-vendas-pela-internet-112": {
+    "audience": "Para empreendedores que desejam compreender os fundamentos de vendas online.",
+    "context": "O manual discute a escolha de produtos, pesquisa de mercado, público-alvo e concorrência. As referências a hábitos de consumo e tecnologias retratam a época da publicação.",
+    "practice": "Identifique um segmento, compare ofertas existentes e avalie demanda e custos antes de investir.",
+    "ready": true
+  },
+  "mentoria-e-lideranca-de-equipes-113": {
+    "audience": "Para líderes, mentores e profissionais interessados em relações de aprendizagem.",
+    "context": "O UpLine Imparável aborda a relação entre mentor e aprendiz, credibilidade e orientação de equipes. A edição é de 2017.",
+    "practice": "Defina expectativas, ofereça feedback específico e acompanhe a evolução das pessoas sem prometer resultados financeiros.",
+    "ready": true
+  },
+  "vendas-online-e-gestao-de-pedidos-114": {
+    "audience": "Para quem deseja conhecer processos de comercialização, fornecedores e entrega de produtos.",
+    "context": "O guia aborda venda pelo eBay, seleção de fornecedores, dropshipping, anúncios, expedição, atendimento e acompanhamento de vendas. As regras e interfaces de plataformas devem ser verificadas na atualidade.",
+    "practice": "Mapeie custos, qualidade dos fornecedores, prazos e responsabilidades de entrega antes de criar uma oferta.",
+    "ready": true
+  },
+  "networking-profissional-115": {
+    "audience": "Para profissionais interessados em desenvolver relações e oportunidades de colaboração.",
+    "context": "O livro aborda a construção de redes de contatos e a importância de ampliar horizontes profissionais. A edição de 2011 apresenta uma perspectiva sobre relações em diferentes setores.",
+    "practice": "Identifique áreas de interesse comum, converse com pessoas de diferentes contextos e cultive relações recíprocas.",
+    "ready": true
+  },
+  "offline-super-cash-service-business-fundamentals-116": {
+    "audience": "For readers exploring the foundations of a service-based business.",
+    "context": "This guide covers offline business planning, service ideas, finding prospective clients, sales, outsourcing and contracts. It does not guarantee income, and business practices should be checked against current requirements.",
+    "practice": "Identify a service you can deliver, define the target customer and estimate costs before pursuing an opportunity.",
+    "ready": true
   }
 }
