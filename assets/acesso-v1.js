@@ -497,6 +497,72 @@ const offers = {
     "enabled": false,
     "url": "",
     "price": "R$ 25,90"
+  },
+  "seo-para-sites-de-sucesso-077": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "taticas-de-marketing-digital-078": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "tempo-e-dinheiro-nos-negocios-em-casa-079": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "criando-uma-marca-online-080": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "organizando-as-dividas-081": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "planejando-viagens-com-mais-organizacao-082": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "decoracao-de-festas-como-negocio-083": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "renda-extra-com-artesanato-084": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "erros-comuns-no-planejamento-de-viagens-085": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "educacao-e-convivencia-com-caes-086": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
+  },
+  "infoprodutos-ideias-e-primeiros-passos-087": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90"
   }
 };
 const slug = document.body.dataset.product;
