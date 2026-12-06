@@ -13,6 +13,7 @@ assert not out.exists(), 'Diretório de build já existe'
 data = json.loads((root/'assets/catalogo-v1.js').read_text().strip().removeprefix('window.GEB_CATALOGO=').removesuffix(';'))
 access = json.loads(re.search(r'const offers = (\{[\s\S]*?\n\});', (root/'assets/acesso-v1.js').read_text()).group(1))
 assert data and len({p['slug'] for p in data}) == len(data)
+assert not any(p['id'].startswith('GBL-LEG-') or p.get('legacy') for p in data), 'Referências de mercado não integram o catálogo comercial'
 assert set(access) == {p['slug'] for p in data}
 assert all(not c['enabled'] and c['mode']=='coming_soon' and not c['url'] for c in access.values()), 'Prévia não pode liberar arquivos'
 paths = ['index.html', 'assets/geb-livros.png', 'assets/lp-v1.css', 'assets/catalogo-v1.js', 'assets/catalogo-ui.js', 'assets/acesso-v1.js', 'homologacao/lps/index.html']
@@ -162,7 +163,7 @@ write('homologacao/lps/index.html', directory_page.replace('href="../','href="..
 def taxonomy_slug(name):
     return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode().lower()).strip('-')
 collection_names = list(dict.fromkeys(['Negócios','Vida','Aprendizagem','Propósito']+[p['collection'] for p in visible]))
-category_names = sorted({p['category'] for p in visible}, key=str.casefold)
+category_names = sorted({p['category'] for p in visible} | set(["Fé e espiritualidade"]), key=str.casefold)
 for names in (collection_names,category_names):
     assert all(taxonomy_slug(n) for n in names) and len({taxonomy_slug(n) for n in names})==len(names), 'Colisão de endereço de taxonomia'
 taxonomy = {'colecoes': [{'name':n,'slug':taxonomy_slug(n),'count':sum(p['collection']==n for p in visible)} for n in collection_names], 'categorias':[{'name':n,'slug':taxonomy_slug(n),'count':sum(p['category']==n for p in visible)} for n in category_names]}
@@ -241,6 +242,12 @@ for p in data:
         desc = p['title']+' — '+p['hook']+(' Explore this title at GEB Livros.' if p.get('language') == 'en' else ' Descubre este título en GEB Livros.' if p.get('language','').split('-')[0]=='es' else ' Conheça este título e acompanhe sua disponibilidade no GEB Livros.')
         content = meta(content,domain+'/livro/'+p['slug']+'/',desc,p['title']+' | GEB Livros',p['slug'] in indexable)
     write(rel,content)
+# Endereços publicados equivocadamente: somente aviso neutro, sem preço, capa ou CTA.
+retired_routes = json.loads((root/'config/rotas-retiradas.json').read_text())
+assert not set(retired_routes) & {p['slug'] for p in data}
+for slug in retired_routes:
+    assert re.fullmatch(r'[a-z0-9-]+',slug)
+    write('livro/'+slug+'/index.html',(root/'livro'/slug/'index.html').read_text())
 if production:
     urls = [domain+'/',domain+'/acervo/']+nav_urls+[domain+'/livro/'+p['slug']+'/' for p in data if p['slug'] in indexable]
     write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join('<url><loc>'+escape(u)+'</loc></url>' for u in urls)+'</urlset>\n')

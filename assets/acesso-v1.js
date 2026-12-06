@@ -538,48 +538,6 @@ const offers = {
     "price": "R$ 14,90",
     "currency": "BRL"
   },
-  "o-poder-de-criar-seu-futuro": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 27,90",
-    "currency": "BRL"
-  },
-  "por-que-sonhar": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 26,90",
-    "currency": "BRL"
-  },
-  "a-obra-do-lider": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 17,90",
-    "currency": "BRL"
-  },
-  "adoracao-sem-palavras": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 18,90",
-    "currency": "BRL"
-  },
-  "o-poder-do-empoderamento": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 19,90",
-    "currency": "BRL"
-  },
-  "a-alegria-de-sonhar": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 25,90",
-    "currency": "BRL"
-  },
   "seo-para-sites-de-sucesso-077": {
     "mode": "coming_soon",
     "enabled": false,

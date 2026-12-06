@@ -48,3 +48,10 @@ jobs:
           done
           curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/ -o /tmp/geb-preview
           grep -q 'catalogGrid' /tmp/geb-preview
+
+          for slug in o-poder-de-criar-seu-futuro por-que-sonhar a-obra-do-lider adoracao-sem-palavras o-poder-do-empoderamento a-alegria-de-sonhar; do
+            path="livro/$slug/index.html"
+            curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 "https://geblivros.grupoeduardabispo.com.br/$path?v=$GITHUB_SHA" -o /tmp/geb-retired
+            cmp "production-build/$path" /tmp/geb-retired
+            ! grep -q 'data-access' /tmp/geb-retired
+          done

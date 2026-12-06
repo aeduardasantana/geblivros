@@ -39,7 +39,8 @@ jobs:
           curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/ -o /tmp/preview.html
           grep -q 'catalogGrid' /tmp/preview.html
           curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 https://geblivros.grupoeduardabispo.com.br/previa-v1/assets/catalogo-v1.js -o /tmp/catalogo.js
-          grep -q 'GBL-LEG-006' /tmp/catalogo.js
+          cmp preview-build/assets/catalogo-v1.js /tmp/catalogo.js
+          ! grep -q 'GBL-LEG-' /tmp/catalogo.js
           curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 "https://geblivros.grupoeduardabispo.com.br/previa-v1/assets/geb-livros.png?v=${GITHUB_SHA}" -o /tmp/geb-logo.png
           cmp preview-build/assets/geb-livros.png /tmp/geb-logo.png
           python3 -c "import pathlib; assert pathlib.Path('/tmp/geb-logo.png').read_bytes().startswith(bytes.fromhex('89504e470d0a1a0a')), 'Logo sem assinatura PNG'"
@@ -49,4 +50,11 @@ jobs:
           for path in colecoes/index.html categorias/index.html sobre/index.html contato/index.html assets/taxonomia.json $(find preview-build/colecao preview-build/categoria -name index.html | sed 's|^preview-build/||'); do
             curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 "https://geblivros.grupoeduardabispo.com.br/previa-v1/$path?v=$GITHUB_SHA" -o /tmp/geb-check
             cmp "preview-build/$path" /tmp/geb-check
+          done
+
+          for slug in o-poder-de-criar-seu-futuro por-que-sonhar a-obra-do-lider adoracao-sem-palavras o-poder-do-empoderamento a-alegria-de-sonhar; do
+            path="livro/$slug/index.html"
+            curl --retry-all-errors --retry 3 --retry-delay 2 --fail --silent --show-error --max-time 30 "https://geblivros.grupoeduardabispo.com.br/previa-v1/$path?v=$GITHUB_SHA" -o /tmp/geb-retired
+            cmp "preview-build/$path" /tmp/geb-retired
+            ! grep -q 'data-access' /tmp/geb-retired
           done
