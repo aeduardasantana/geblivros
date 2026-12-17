@@ -50,7 +50,7 @@
     "practice": "Faça perguntas genuínas e considere a continuidade apenas quando houver interesse de ambas as partes."
   },
   "financas-da-familia-em-ordem": {
-    "verified": true
+    "ready": true
   },
   "preparando-se-para-o-relacionamento-certo-012": {
     "audience": "Para quem deseja refletir sobre expectativas antes de iniciar um relacionamento.",
@@ -111,9 +111,9 @@
     "practice": "Escolha uma tarefa administrável, prepare-se e avalie o aprendizado após realizá-la."
   },
   "economia-no-casamento-024": {
-    "audience": "Para quem se interessa por economia e planejamento na vida a dois.",
-    "context": "As prioridades financeiras de um casal podem ser diferentes. Conversar sobre recursos disponíveis e responsabilidades reduz mal-entendidos.",
-    "practice": "Definam juntos um limite de gastos e revisem o orçamento de acordo com as necessidades reais."
+    "audience": "Para casais que desejam conversar sobre os pequenos conflitos da rotina e recuperar a proximidade.",
+    "context": "O silêncio depois de uma discussão pode significar que alguém precisa de tempo. Combinar quando retomar a conversa ajuda a evitar que o assunto fique esquecido.",
+    "practice": "Escolha um episódio recente. Descreva o que aconteceu, diga como se sentiu e pergunte como a outra pessoa viveu aquele momento."
   },
   "fe-e-casamento-025": {
     "audience": "Para pessoas interessadas na relação entre espiritualidade, compromisso e vida conjugal.",
@@ -121,9 +121,7 @@
     "practice": "Reflita sobre como princípios espirituais se traduzem em atitudes concretas de cuidado mútuo."
   },
   "ferias-com-a-familia-026": {
-    "audience": "Para famílias que desejam organizar momentos de descanso e convivência.",
-    "context": "Uma viagem ou passeio exige considerar orçamento, deslocamento, interesses e descanso de todos.",
-    "practice": "Escolham prioridades em conjunto e reservem margem para imprevistos."
+    "ready": true
   },
   "repensando-o-casamento-em-crise-027": {
     "audience": "Para quem precisa refletir sobre o futuro de um casamento em dificuldade.",

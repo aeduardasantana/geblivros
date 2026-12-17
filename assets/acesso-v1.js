@@ -80,8 +80,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90",
-    "currency": "BRL"
+    "price": "US$ 3.99",
+    "currency": "USD"
   },
   "preparando-se-para-o-relacionamento-certo-012": {
     "mode": "coming_soon",
@@ -185,8 +185,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90",
-    "currency": "BRL"
+    "price": "US$ 3.99",
+    "currency": "USD"
   },
   "repensando-o-casamento-em-crise-027": {
     "mode": "coming_soon",
