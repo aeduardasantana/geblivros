@@ -290,8 +290,9 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 9,90",
-    "currency": "BRL"
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
   },
   "o-poder-do-pensamento-positivo-042": {
     "mode": "coming_soon",
@@ -1403,8 +1404,9 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 4,90",
-    "currency": "BRL"
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
   },
   "elementos-para-uma-pagina-de-vendas-efetiva-217": {
     "mode": "coming_soon",
@@ -1594,11 +1596,91 @@ const offers = {
     "url": "",
     "price": "R$ 9,90",
     "currency": "BRL"
+  },
+  "vida-no-marketing-digital-283": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "marketing-na-internet-para-maes-que-ficam-em-casa-284": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "inteligencia-artificial-em-marketing-digital-285": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "webinars-de-a-a-z-286": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "utilize-material-plr-287": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "trafego-segmentado-simplificado-288": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "o-grande-curso-de-leitura-rapida-289": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "marketing-with-infographics-290": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "USD",
+    "catalogOnly": true
+  },
+  "my-google-classroom-291": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "USD",
+    "catalogOnly": true
+  },
+  "a-explosao-do-marketing-de-rede-292": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
   }
 };
 const slug = document.body.dataset.product;
 const offer = offers[slug];
-if (!offer) return;
+if (!offer || offer.catalogOnly) return;
 const free = offer.mode === 'free';
 const lang = document.documentElement.lang.split('-')[0];
 const en = lang === 'en', es = lang === 'es';

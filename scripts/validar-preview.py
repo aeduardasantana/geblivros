@@ -27,6 +27,12 @@ for p in data:
     currency = p.get('currency', 'BRL')
     language = p.get('language','pt-BR').split('-')[0]
     assert currency in ('BRL','USD','EUR') and currency == {'pt':'BRL','en':'USD','es':'EUR'}.get(language,currency), (slug, 'moeda inválida')
+    if p.get('catalogOnly'):
+        assert access[slug].get('catalogOnly') and p['price']==access[slug]['price']=='' and 'data-access-price' not in content
+        assert cover in content
+        ET.parse(root/cover)
+        paths += [html, cover]
+        continue
     assert re.fullmatch(r'\d+,\d{2}',p['price']), (slug,'preço inválido')
     raw_price = ('US$ '+p['price'].replace(',','.') if currency == 'USD' else '€ '+p['price'] if currency == 'EUR' else 'R$ '+p['price'])
     assert raw_price in content and access[slug]['price'] == raw_price and access[slug].get('currency') == currency, (slug,'preço ou moeda divergente')
@@ -41,6 +47,8 @@ for path in paths:
         content = dest.read_text()
         lang = re.search(r'<html lang="([^"]+)"',content).group(1).split('-')[0]
         cta = {'en':'COMING SOON','es':'PRÓXIMAMENTE'}.get(lang,'DISPONÍVEL EM BREVE')
+        if access[Path(path).parent.name].get('catalogOnly'):
+            cta = 'UNAVAILABLE' if lang=='en' else 'INDISPONÍVEL'
         content, count = re.subn(r'(<button\b[^>]*\bdata-access\b[^>]*>)[^<]*(</button>)', lambda m: m.group(1)+cta+m.group(2), content)
         assert count == 2, (path, 'CTAs esperados', count)
         assert 'GRATUITO HOJE' not in content, (path, 'CTA antigo')
@@ -98,6 +106,7 @@ def meta(content, canonical, description, title, indexed):
     tags = '<link rel="canonical" href="'+canonical+'"><meta property="og:type" content="website"><meta property="og:title" content="'+escape(title, quote=True)+'"><meta property="og:description" content="'+escape(description, quote=True)+'"><meta property="og:url" content="'+canonical+'">'
     return content.replace('</head>', tags+'</head>', 1)
 def display_price(p):
+    if p.get('catalogOnly'): return 'Sem oferta'
     if p['price']=='0,00': return 'Gratuito'
     return 'US$ '+p['price'].replace(',','.') if p.get('currency')=='USD' else '€ '+p['price'] if p.get('currency')=='EUR' else 'R$ '+p['price']
 def card(p, prefix):
@@ -144,7 +153,7 @@ def public_copy(content, p):
     return content
 
 # Acervo em tabela: HTML rastreável, filtros e ordenação no cabeçalho.
-visible = sorted((p for p in data if p['id'] != 'GBL-CAND-031'),key=lambda p:p['title'].casefold())
+visible = sorted((p for p in data if not p.get('variantOf')),key=lambda p:p['title'].casefold())
 def public_type(p):
     # Não anunciar um pacote multimídia ou kit sem conferir seus entregáveis.
     if p.get('pilot') or p.get('legacy') or p['format'].startswith('E-book'):
@@ -152,7 +161,7 @@ def public_type(p):
     return 'Material digital'
 def options(values, default):
     return '<option value="">'+escape(default)+'</option>'+''.join('<option value="'+escape(v,quote=True)+'">'+escape(v)+'</option>' for v in sorted(set(values),key=str.casefold))
-rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'" data-currency="'+escape(p.get('currency','BRL'))+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">'+escape(display_price(p))+'</td></tr>' for p in visible)
+rows = ''.join('<tr data-price="'+escape(p['price'].replace(',','.'))+'" data-currency="'+escape(p.get('currency','BRL'))+'" data-aliases="'+escape(' '.join(p.get('aliases',[])),quote=True)+'"><td><a href="../livro/'+p['slug']+'/">'+escape(p['title'])+'</a></td><td>'+escape(public_type(p))+'</td><td>'+escape(p['category'])+'</td><td class="money">'+escape(display_price(p))+'</td></tr>' for p in visible)
 directory_page = (root/'templates/acervo.html').read_text()
 directory_page = directory_page.replace('@@ROWS@@',rows).replace('@@TYPES@@',options([public_type(p) for p in visible],'Todos os tipos')).replace('@@CATEGORIES@@',options([p['category'] for p in visible],'Todas as categorias')).replace('@@COUNT@@',str(len(visible)))
 assert '@@' not in directory_page
@@ -229,10 +238,10 @@ for p in data:
     cover.write_text(svg)
     rel = 'livro/'+p['slug']+'/index.html'
     content = public_copy((out/rel).read_text(), p)
-    matches = [q for q in data if q['slug'] != p['slug'] and not q.get('duplicate') and q['category']==p['category']]
+    matches = [q for q in visible if q['slug'] != p['slug'] and not q.get('duplicate') and q['category']==p['category']]
     matches.sort(key=lambda q:(q['slug'] not in indexable,q['title'].casefold()))
     if not matches:
-        matches = [q for q in data if q['slug'] != p['slug'] and q['collection']==p['collection'] and not q.get('duplicate')][:3]
+        matches = [q for q in visible if q['slug'] != p['slug'] and q['collection']==p['collection'] and not q.get('duplicate')][:3]
     related = '<section class="wrap faq"><h2>Leituras relacionadas</h2><ul>'+''.join(card(q,'../../') for q in matches[:3])+'</ul><p><a href="../../acervo/" style="text-decoration:underline">Explorar todos os títulos</a></p></section>'
     if p.get('language') == 'en': related = '<section class="wrap faq"><h2>Explore the catalog</h2><p><a href="../../acervo/">View all titles</a></p></section>'
     if p.get('language','').split('-')[0] == 'es': related = '<section class="wrap faq"><h2>Explora el catálogo</h2><p><a href="../../acervo/">Ver todos los títulos</a></p></section>'
@@ -245,6 +254,15 @@ for p in data:
         content = content.replace('PRÉVIA EDITORIAL · Acesso em preparação','DISPONÍVEL EM BREVE').replace('GEB Livros · Prévia editorial','GEB Livros · Acervo digital')
         desc = p['title']+' — '+p['hook']+(' Explore this title at GEB Livros.' if p.get('language') == 'en' else ' Descubre este título en GEB Livros.' if p.get('language','').split('-')[0]=='es' else ' Conheça este título e acompanhe sua disponibilidade no GEB Livros.')
         content = meta(content,domain+'/livro/'+p['slug']+'/',desc,p['title']+' | GEB Livros',p['slug'] in indexable)
+    if p.get('editionNote'):
+        content = content.replace('<main>', '<main><p class="wrap" style="padding-block:16px">'+escape(p['editionNote'])+'</p>',1)
+    if p.get('variantOf'):
+        original = next(q for q in visible if q['slug']==p['variantOf'])
+        target = '../'+original['slug']+'/'
+        content = re.sub(r'<main[\s\S]*?</main>', '<main class="wrap" style="padding-block:64px"><h1>'+escape(p['title'])+'</h1><p>Esta edição está agrupada com <a style="text-decoration:underline" href="'+target+'">'+escape(original['title'])+'</a>.</p></main>', content)
+        content = content.replace('</head>','<meta http-equiv="refresh" content="0; url='+target+'"></head>')
+        if production: content=content.replace(domain+'/livro/'+p['slug']+'/',domain+'/livro/'+original['slug']+'/')
+        assert 'data-access-price' not in content
     write(rel,content)
 # Endereços publicados equivocadamente: somente aviso neutro, sem preço, capa ou CTA.
 retired_routes = json.loads((root/'config/rotas-retiradas.json').read_text())
