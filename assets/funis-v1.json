@@ -1,0 +1,35 @@
+[
+  {
+    "id": "GBL-FUN-001",
+    "slug": "diagnostico-de-produto-digital",
+    "title": "Diagnóstico de Produto Digital",
+    "offer": "GBL-OF-005",
+    "primary": "GBL-CAND-190",
+    "entry": "GBL-CAND-217",
+    "status": "homologacao",
+    "captureEnabled": false,
+    "checkoutEnabled": false
+  },
+  {
+    "id": "GBL-FUN-002",
+    "slug": "checklist-de-copywriting",
+    "title": "Checklist de Copywriting",
+    "offer": "GBL-OF-004",
+    "primary": "GBL-CAND-173",
+    "entry": "GBL-CAND-217",
+    "status": "homologacao",
+    "captureEnabled": false,
+    "checkoutEnabled": false
+  },
+  {
+    "id": "GBL-FUN-003",
+    "slug": "mapa-de-conteudo-para-blogs",
+    "title": "Mapa de Conteúdo para Blogs",
+    "offer": "GBL-OF-007",
+    "primary": "GBL-CAND-219",
+    "entry": "GBL-CAND-216",
+    "status": "homologacao",
+    "captureEnabled": false,
+    "checkoutEnabled": false
+  }
+]
