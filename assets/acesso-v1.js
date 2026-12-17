@@ -1676,6 +1676,46 @@ const offers = {
     "price": "",
     "currency": "BRL",
     "catalogOnly": true
+  },
+  "copywriting-supremo-293": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "e-mail-marketing-super-eficiente-294": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "marketing-de-nicho-295": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "copy-persuasiva-para-instagram-296": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "timeless-sales-strategies-297": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "USD",
+    "catalogOnly": true
   }
 };
 const slug = document.body.dataset.product;
