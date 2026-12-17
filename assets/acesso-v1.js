@@ -1716,6 +1716,94 @@ const offers = {
     "price": "",
     "currency": "USD",
     "catalogOnly": true
+  },
+  "como-criar-o-seu-negocio-online-gerando-novas-fontes-de-renda-209": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "abc-do-e-commerce-210": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "divulgacao-de-blogs-nos-mecanismos-de-busca-226": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "escrita-magica-248": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "guia-passo-a-passo-para-ganhar-dinheiro-com-o-hotmart-252": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "5-dicas-para-comecar-a-ganhar-dinheiro-na-internet-255": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "17-maneiras-de-ganhar-dinheiro-na-internet-256": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "e-mails-milionarios-263": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "lucrando-sem-gastar-274": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "12-passos-para-divulgar-seu-site-ou-blog-275": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-ganhar-dinheiro-com-wordpress-277": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
   }
 };
 const slug = document.body.dataset.product;
