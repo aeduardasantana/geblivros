@@ -105,6 +105,10 @@ def card(p, prefix):
 
 # Copy pública: conteúdo comercial estável; bastidores permanecem na governança.
 editorial = json.loads((root/'config/copy-publica.json').read_text())
+# As páginas com texto próprio mantêm a redação do HTML, sem substituir os textos antigos.
+inline = json.loads((root/'config/texto-na-pagina.json').read_text())
+assert len(inline) == len(set(inline)) and not set(inline).intersection(editorial)
+editorial.update({slug: {'ready':True} for slug in inline})
 assert set(editorial) == {p['slug'] for p in data}
 def public_copy(content, p):
     c = editorial[p['slug']]
@@ -259,6 +263,18 @@ if production:
     assert all('noindex,follow' in (out/'livro'/p['slug']/'index.html').read_text() for p in data if p['slug'] not in indexable)
     print(f'SEO: {len(urls)} URLs no sitemap; {len(data)-len(indexable)} LPs aguardam revisão antes de indexação.')
 
+
+# Os mesmos caminhos relativos atendem à raiz e à prévia em subdiretório.
+shutil.copyfile(root/'assets/captacao-v1.css', out/'assets/captacao-v1.css')
+for relative in ('captacao/index.html', 'captacao/diagnostico-de-produto-digital/index.html',
+                 'captacao/checklist-de-copywriting/index.html', 'captacao/mapa-de-conteudo-para-blogs/index.html'):
+    text = (root/relative).read_text()
+    prefix = '../' * (len(Path(relative).parts)-1)
+    text = text.replace('href="/', 'href="'+prefix)
+    if production:
+        text = text.replace('Prévia de homologação. ', '').replace('Acervo de homologação. ', '')
+    assert '<form' not in text.lower()
+    write(relative, text)
 
 # Rodapé institucional nas páginas de navegação; LPs preservam o rodapé original.
 footer_template = (root/'templates/rodape.html').read_text()

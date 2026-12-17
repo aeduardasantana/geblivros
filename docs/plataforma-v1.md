@@ -10,7 +10,7 @@ A página `homologacao/index.html` contém um protótipo estático de catálogo,
 - Administração: autenticação, controle de acesso por papel, catálogo, pedidos, clientes, relatórios, logs sem segredos.
 ## Próximos passos
 1. Testar protótipo no navegador: busca com/sem acentos, filtro, adição, remoção, totais, revisão, país e bloqueio de simulação sem aceite; verificar mobile e teclado.
-2. Confirmar domínio efetivo: arquivo GEB-Livros.txt informa livros.grupoeduardabispo.com.br; README atual informa geblivros.grupoeduardabispo.com.br; CNAME informa materiais.grupoeduardabispo.com.br. Não alterar DNS nem CNAME até validar.
+2. Domínio oficial confirmado em 17/12/2026 — https://geblivros.grupoeduardabispo.com.br/. A publicação usa a Locaweb. O CNAME do repositório não integra a pasta publicada.
 3. Validar hospedagem PHP/MySQL e isolar homologação da produção. Não alterar credenciais, workflows ou infraestrutura existente nesta etapa.
 4. Implementar modelo de dados, endpoints internos e pedidos de teste com provedor simulado exclusivamente em homologação.
 5. Implementar área de cliente e administração; testar autorização e impedir acesso a arquivos sem compra.
