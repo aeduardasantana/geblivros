@@ -1062,6 +1062,538 @@ const offers = {
     "url": "",
     "price": "R$ 19,90",
     "currency": "BRL"
+  },
+  "guia-do-empreendedor-digital-162": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "internet-business-for-newbies-163": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "affiliate-cash-machines-164": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "nocoes-basicas-de-seo-165": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-road-to-niches-166": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "marketing-relacional-com-emails-167": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "online-marketing-for-offline-businesses-168": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "guide-to-successful-information-marketing-169": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "guide-to-self-publishing-success-170": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "landing-page-success-guide-171": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "manual-do-copywriter-173": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "introduction-to-cpa-174": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "business-gamification-175": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "internet-marketing-basics-for-newbies-176": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "confident-public-speaking-unlocked-177": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "estrategias-de-vendas-intemporais-178": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "crowdfunded-179": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "contratacao-de-trabalhadores-virtuais-180": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-use-words-that-sell-181": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "entendendo-e-dominando-o-blog-wordpress-182": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "como-trabalhar-menos-e-alcancar-mais-183": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "como-falar-em-palco-e-cativar-o-seu-publico-184": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "building-influence-with-free-membership-sites-186": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "how-to-develop-your-own-hot-selling-product-187": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "10-maneiras-de-escrever-anuncios-mais-eficazes-189": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "7-passos-para-ter-seu-proprio-produto-digital-190": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "marketing-online-191": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "easy-ezine-profits-192": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "fiverr-gold-193": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "como-atrair-mais-clientes-online-194": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "5-dicas-para-divulgar-online-195": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "21-dicas-para-recrutar-afiliados-196": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "como-estar-motivado-e-alcancar-o-sucesso-197": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "como-levar-o-seu-blog-para-o-proximo-nivel-198": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "como-gerar-trafego-para-o-seu-blog-199": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "marketing-de-afiliados-de-a-a-z-200": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "marketing-viral-201": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "marketing-por-e-mail-de-a-a-z-202": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "create-a-successful-marketing-plan-from-scratch-204": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "4-ways-to-choose-the-best-graphic-designer-for-your-business-205": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 1.49",
+    "currency": "USD"
+  },
+  "redes-sociais-facilitadas-206": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "economizando-tempo-e-dinheiro-em-negocios-a-partir-de-casa-207": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "especialista-em-redacao-copywriting-208": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "descubra-as-coisas-obrigatorias-na-criacao-de-uma-marca-de-sucesso-211": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "build-your-tribe-212": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "marketing-com-newsletters-de-a-a-z-213": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "a-mentalidade-de-sucesso-do-empreendedor-online-214": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "a-febre-das-palavras-chave-215": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "12-segredos-sobre-seo-para-ter-um-site-de-sucesso-216": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 4,90",
+    "currency": "BRL"
+  },
+  "elementos-para-uma-pagina-de-vendas-efetiva-217": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "e-book-marketing-exposed-218": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.49",
+    "currency": "USD"
+  },
+  "como-comecar-um-blog-de-sucesso-219": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "as-melhores-estrategias-de-marketing-220": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "emergency-cash-with-freelancing-221": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 1.49",
+    "currency": "USD"
+  },
+  "google-adsense-for-newbies-223": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "como-ganhar-dinheiro-com-um-blog-227": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "como-se-tornar-um-lider-em-marketing-online-229": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "capacitacao-financeira-230": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "como-iniciar-um-lucrativo-negocio-online-231": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "como-gerar-toneladas-de-trafego-com-banners-233": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 4,90",
+    "currency": "BRL"
+  },
+  "6-ideias-para-comecar-a-ganhar-dinheiro-na-internet-234": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "explosao-nas-redes-sociais-238": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-rules-to-forum-marketing-239": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 1.49",
+    "currency": "USD"
+  },
+  "branding-yourself-and-your-business-240": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "the-complete-internet-marketing-strategy-241": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 3.99",
+    "currency": "USD"
+  },
+  "5-top-tools-for-starting-a-membership-242": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 1.49",
+    "currency": "USD"
+  },
+  "guide-to-give-away-events-250": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.49",
+    "currency": "USD"
+  },
+  "como-comprar-da-china-253": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "desenvolva-o-seu-qi-financeiro-257": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "firesale-essence-261": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.49",
+    "currency": "USD"
+  },
+  "e-books-gratis-expostos-262": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "ganhar-dinheiro-com-hospedagem-de-sites-265": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "como-criar-mini-sites-arrasadores-que-vendem-como-loucos-266": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "fire-your-boss-and-join-the-internet-marketing-revolution-268": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "US$ 2.49",
+    "currency": "USD"
+  },
+  "estrategias-de-dinheiro-278": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
+  },
+  "como-planejar-seu-primeiro-produto-digital-282": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 9,90",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;
