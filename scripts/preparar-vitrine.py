@@ -92,6 +92,22 @@ access_path.write_text(access_raw[:match.start(1)] + json.dumps(offers, ensure_a
 for path in out.rglob("*.html"):
     html = path.read_text()
     html = re.sub(r'US\$\s*\d+[.,]\d{2}|€\s*\d+[.,]\d{2}', 'R$ 14,90', html)
+    if path.parent.parent.name != "livro":
+        by_slug = {p["slug"]: p for p in catalog}
+        def update_row(m):
+            row = m.group(0)
+            slug = re.search(r'livro/([a-z0-9-]+)/', row)
+            if not slug or slug.group(1) not in by_slug:
+                return row
+            p = by_slug[slug.group(1)]
+            label = "Sem oferta" if p.get("catalogOnly") else "R$ " + p["price"]
+            row = re.sub(r'(<td class="money">)[^<]*(</td>)',
+                         lambda t: t.group(1) + label + t.group(2), row)
+            row = re.sub(r'data-currency="[^"]*"', 'data-currency="BRL"', row)
+            row = re.sub(r'data-price="[^"]*"', 'data-price="' +
+                         (p["price"].replace(",", ".") or "0") + '"', row)
+            return row
+        html = re.sub(r'<tr\b[^>]*>[\s\S]*?</tr>', update_row, html)
     path.write_text(html)
 assert all(not o.get("enabled") and not o.get("url") for o in offers.values())
 print("Vitrine preparada em BRL; pagamentos permanecem desativados.")
