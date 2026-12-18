@@ -290,9 +290,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 9,90",
+    "currency": "BRL"
   },
   "o-poder-do-pensamento-positivo-042": {
     "mode": "coming_soon",
@@ -1278,9 +1277,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "21-dicas-para-recrutar-afiliados-196": {
     "mode": "coming_soon",
@@ -1405,9 +1403,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 4,90",
+    "currency": "BRL"
   },
   "elementos-para-uma-pagina-de-vendas-efetiva-217": {
     "mode": "coming_soon",
@@ -1602,236 +1599,199 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "marketing-na-internet-para-maes-que-ficam-em-casa-284": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "inteligencia-artificial-em-marketing-digital-285": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "webinars-de-a-a-z-286": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "utilize-material-plr-287": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "trafego-segmentado-simplificado-288": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "o-grande-curso-de-leitura-rapida-289": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "marketing-with-infographics-290": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "USD",
-    "catalogOnly": true
+    "price": "US$ 3.99",
+    "currency": "USD"
   },
   "my-google-classroom-291": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "USD",
-    "catalogOnly": true
+    "price": "US$ 3.99",
+    "currency": "USD"
   },
   "a-explosao-do-marketing-de-rede-292": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "copywriting-supremo-293": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "e-mail-marketing-super-eficiente-294": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "marketing-de-nicho-295": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "copy-persuasiva-para-instagram-296": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "timeless-sales-strategies-297": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "USD",
-    "catalogOnly": true
+    "price": "US$ 3.99",
+    "currency": "USD"
   },
   "como-criar-o-seu-negocio-online-gerando-novas-fontes-de-renda-209": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "abc-do-e-commerce-210": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "divulgacao-de-blogs-nos-mecanismos-de-busca-226": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "escrita-magica-248": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "guia-passo-a-passo-para-ganhar-dinheiro-com-o-hotmart-252": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "5-dicas-para-comecar-a-ganhar-dinheiro-na-internet-255": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "17-maneiras-de-ganhar-dinheiro-na-internet-256": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "e-mails-milionarios-263": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "lucrando-sem-gastar-274": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "12-passos-para-divulgar-seu-site-ou-blog-275": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-ganhar-dinheiro-com-wordpress-277": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;
 const offer = offers[slug];
-if (!offer || offer.catalogOnly) return;
-const free = offer.mode === 'free';
+if (!offer) return;
 const lang = document.documentElement.lang.split('-')[0];
-const en = lang === 'en', es = lang === 'es';
-let url = null;
+const free = offer.price === 'R$ 0,00' || offer.price === 'US$ 0.00' || offer.price === '€ 0,00';
+const caption = lang === 'en' ? (free ? 'ACCESS FOR FREE' : 'BUY') : lang === 'es' ? (free ? 'ACCEDER GRATIS' : 'COMPRAR') : (free ? 'ACESSAR GRATUITAMENTE' : 'COMPRAR');
+let url;
 try { const candidate = new URL(offer.url); if (candidate.protocol === 'https:') url = candidate.href; } catch (_) {}
-const active = offer.enabled === true && url !== null && ['free','paid'].includes(offer.mode);
-const caption = es ? (!active ? 'PRÓXIMAMENTE' : free ? 'ACCESO GRATUITO' : 'ACCEDER AHORA') : en ? (!active ? 'COMING SOON' : free ? 'FREE ACCESS' : 'ACCESS NOW') : (!active ? 'DISPONÍVEL EM BREVE' : free ? 'GRATUITO HOJE' : 'ACESSAR AGORA');
 document.querySelectorAll('[data-access]').forEach(node => {
   node.textContent = caption;
-  if (active) {
-    const a = document.createElement('a');
-    a.className = node.className;
-    a.href = url;
-    a.textContent = caption;
-    a.rel = 'noopener noreferrer';
-    a.dataset.access = '';
-    node.replaceWith(a);
+  if (offer.enabled === true && url && ['paid','free'].includes(offer.mode)) {
+    const link = document.createElement('a');
+    link.className = node.className; link.href = url; link.textContent = caption;
+    link.rel = 'noopener noreferrer'; link.dataset.access = ''; node.replaceWith(link);
   } else { node.disabled = true; }
 });
-document.querySelectorAll('[data-access-price]').forEach(el => {el.textContent = /^(?:R\$|US\$|€) 0[,.]00$/.test(offer.price) ? (en ? 'Free' : es ? 'Gratis' : 'Gratuito') : offer.price;});
-document.querySelectorAll('[data-access-label]').forEach(el => {el.textContent = en ? 'Price' : es ? 'Precio' : 'Preço do material';});
-document.querySelectorAll('[data-access-message]').forEach(el => {el.textContent = es ? (active ? (free ? 'Acceso gratuito.' : 'Continúa al pago.') : 'Este título estará disponible próximamente. No se está cobrando ningún importe.') : en ? (active ? (free ? 'Free access.' : 'Continue to checkout.') : 'This title is coming soon. No payment is being collected.') : active ? (free ? 'Acesso gratuito, sem cobrança.' : 'Você será direcionado ao checkout.') : 'Este material estará disponível em breve. Não há cobrança neste momento.';});
-document.querySelectorAll('[data-access-faq]').forEach(el => {el.textContent = es ? (active ? (free ? 'Selecciona ACCESO GRATUITO para abrir el libro.' : 'Selecciona ACCEDER AHORA para continuar.') : 'El acceso aún no está disponible. Consulta esta página para conocer la disponibilidad.') : en ? (active ? (free ? 'Select FREE ACCESS to open the book.' : 'Select ACCESS NOW to continue.') : 'Access is not yet available. Check this page for availability.') : active ? (free ? 'Clique em GRATUITO HOJE para acessar o material, sem pagamento.' : 'Clique em ACESSAR AGORA para seguir ao checkout.') : 'O acesso ainda não está disponível. Consulte esta página para acompanhar a disponibilidade.';});
-document.querySelectorAll('[data-access-banner]').forEach(el => {el.textContent = es ? (active ? (free ? 'Acceso gratuito' : 'Disponible') : 'PRÓXIMAMENTE') : en ? (active ? (free ? 'Free access' : 'Available') : 'COMING SOON') : active ? (free ? 'Acesso gratuito nesta etapa' : 'Oferta disponível') : 'DISPONÍVEL EM BREVE';});
 })();

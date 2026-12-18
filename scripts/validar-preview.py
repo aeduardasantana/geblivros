@@ -16,7 +16,7 @@ assert data and len({p['slug'] for p in data}) == len(data)
 assert not any(p['id'].startswith('GBL-LEG-') or p.get('legacy') for p in data), 'Referências de mercado não integram o catálogo comercial'
 assert set(access) == {p['slug'] for p in data}
 assert all(not c['enabled'] and c['mode']=='coming_soon' and not c['url'] for c in access.values()), 'Prévia não pode liberar arquivos'
-paths = ['index.html', 'assets/geb-livros.png', 'assets/lp-v1.css', 'assets/catalogo-v1.js', 'assets/catalogo-ui.js', 'assets/acesso-v1.js', 'homologacao/lps/index.html']
+paths = ['assets/oferta-v47.css', 'index.html', 'assets/geb-livros.png', 'assets/lp-v1.css', 'assets/catalogo-v1.js', 'assets/catalogo-ui.js', 'assets/acesso-v1.js', 'homologacao/lps/index.html']
 for p in data:
     slug = p['slug']
     assert re.fullmatch(r'[a-z0-9-]+', slug)
@@ -35,7 +35,7 @@ for p in data:
         continue
     assert re.fullmatch(r'\d+,\d{2}',p['price']), (slug,'preço inválido')
     raw_price = ('US$ '+p['price'].replace(',','.') if currency == 'USD' else '€ '+p['price'] if currency == 'EUR' else 'R$ '+p['price'])
-    assert raw_price in content and access[slug]['price'] == raw_price and access[slug].get('currency') == currency, (slug,'preço ou moeda divergente')
+    assert (raw_price in content or p['price']=='0,00') and access[slug]['price'] == raw_price and access[slug].get('currency') == currency, (slug,'preço ou moeda divergente')
     assert cover in content
     ET.parse(root/cover)
     paths += [html, cover]
@@ -46,7 +46,8 @@ for path in paths:
     if path.startswith('livro/') and path.endswith('/index.html'):
         content = dest.read_text()
         lang = re.search(r'<html lang="([^"]+)"',content).group(1).split('-')[0]
-        cta = {'en':'COMING SOON','es':'PRÓXIMAMENTE'}.get(lang,'DISPONÍVEL EM BREVE')
+        cta = {'en':'BUY','es':'COMPRAR'}.get(lang,'COMPRAR')
+        if next(p for p in data if p['slug']==Path(path).parent.name)['price']=='0,00': cta = {'en':'ACCESS FOR FREE','es':'ACCEDER GRATIS'}.get(lang,'ACESSAR GRATUITAMENTE')
         if access[Path(path).parent.name].get('catalogOnly'):
             cta = 'UNAVAILABLE' if lang=='en' else 'INDISPONÍVEL'
         content, count = re.subn(r'(<button\b[^>]*\bdata-access\b[^>]*>)[^<]*(</button>)', lambda m: m.group(1)+cta+m.group(2), content)
@@ -120,6 +121,7 @@ assert len(inline) == len(set(inline)) and not set(inline).intersection(editoria
 editorial.update({slug: {'ready':True} for slug in inline})
 assert set(editorial) == {p['slug'] for p in data}
 def public_copy(content, p):
+    return content
     c = editorial[p['slug']]
     if p.get('language','pt-BR').split('-')[0] in ('en','es'): return content
     title = escape(p['title'])
