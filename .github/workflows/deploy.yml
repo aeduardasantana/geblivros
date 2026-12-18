@@ -21,6 +21,11 @@ jobs:
           node --check assets/acesso-v1.js
           python3 -m pip install --disable-pip-version-check Pillow
           python3 scripts/validar-preview.py --production
+      - name: Preparar vitrine comercial em reais
+        run: |
+          python3 scripts/preparar-vitrine.py
+          node --check production-build/assets/catalogo-v1.js
+          node --check production-build/assets/acesso-v1.js
       - name: Publicar frontend definitivo
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
