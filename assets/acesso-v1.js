@@ -2128,6 +2128,27 @@ const offers = {
     "price": "",
     "currency": "BRL",
     "catalogOnly": true
+  },
+  "como-ganhar-com-mini-sites-299": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "o-famoso-direito-de-revenda-300": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "planos-secretos-lucros-de-10-reais-301": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
   }
 };
 const slug = document.body.dataset.product;
