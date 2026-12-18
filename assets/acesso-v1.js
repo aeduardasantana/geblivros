@@ -1623,13 +1623,6 @@ const offers = {
     "price": "R$ 14,90",
     "currency": "BRL"
   },
-  "utilize-material-plr-287": {
-    "mode": "coming_soon",
-    "enabled": false,
-    "url": "",
-    "price": "R$ 14,90",
-    "currency": "BRL"
-  },
   "trafego-segmentado-simplificado-288": {
     "mode": "coming_soon",
     "enabled": false,
@@ -1781,65 +1774,57 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "super-alimentos-antienvelhecimento-089": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "adeus-a-depressao-090": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "sopa-para-emagrecer-091": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-perder-peso-comendo-092": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-queimar-gordura-com-danca-094": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "tenha-uma-barriga-chapada-facilmente-095": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "alimentos-caseiros-para-animais-096": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "online-business-plan-097": {
     "mode": "coming_soon",
@@ -1853,9 +1838,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "unlocking-the-niche-code-185": {
     "mode": "coming_soon",
@@ -1869,97 +1853,85 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "referral-marketing-special-report-203": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "google-exposto-222": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "google-adsense-para-blog-monetizacao-224": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "aprenda-como-montar-e-ganhar-dinheiro-com-seu-blog-wordpress-v1-0-225": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "30-maximum-conversion-rate-tips-228": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-receber-dinheiro-online-232": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "dezenove-regras-operacionais-para-se-tornar-um-vencedor-235": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "pequeno-mestria-negocios-236": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "7-key-elements-every-successful-marketer-follows-237": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "show-me-the-plan-part-1-243": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "show-me-the-plan-part-2-244": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "infonegocio-como-ganhar-dinheiro-vendendo-produtos-digitais-pela-internet-245": {
     "mode": "coming_soon",
@@ -1973,137 +1945,120 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "maquina-de-trafego-247": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "mr-x-reveals-all-249": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "google-secrets-251": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "a-fabrica-dos-sonhos-254": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "7-caminhos-para-um-trafego-ilimitado-258": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "bum-marketing-259": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "the-jvzoo-success-story-260": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-ter-lucros-com-a-publicidade-no-facebook-264": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "despeca-o-seu-patrao-267": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-ganhar-dinheiro-online-269": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "como-ganhar-dinheiro-na-internet-sem-gastar-270": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "desperate-market-domination-271": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "link-wheel-mastery-272": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "as-3-melhores-maneiras-de-ganhar-dinheiro-na-internet-273": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "marketing-de-rede-dicas-para-o-sucesso-276": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "as-armadilhas-mortais-do-marketing-de-rede-279": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "a-sobrevivencia-no-marketing-de-rede-280": {
     "mode": "coming_soon",
@@ -2117,9 +2072,8 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "",
-    "currency": "BRL",
-    "catalogOnly": true
+    "price": "R$ 14,90",
+    "currency": "BRL"
   },
   "resale-rights-the-alternative-298": {
     "mode": "coming_soon",
@@ -2144,6 +2098,321 @@ const offers = {
     "currency": "BRL"
   },
   "planos-secretos-lucros-de-10-reais-301": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "a-comprehensive-guide-to-finding-your-perfect-woman-302": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "various-personality-types-and-how-to-deal-with-them-303": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "super-speed-dating-secrets-304": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "sex-and-romance-305": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "rekindle-the-romance-306": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "online-dating-secrets-307": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "love-and-relationships-308": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "getting-ready-for-the-right-relationship-309": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "getting-the-women-of-your-dreams-310": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-perfect-wedding-speech-311": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "romantic-ideas-for-a-memorable-valentine-s-day-312": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "divorce-prevention-rescue-mission-313": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-save-your-relationship-314": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-organize-your-wedding-on-a-budget-315": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "money-saving-tips-for-families-316": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "prevent-divorce-and-save-your-marriage-317": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-become-the-girl-that-men-adore-318": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "concrete-confidence-319": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-woo-a-woman-320": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-get-your-ex-back-321": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-date-any-girl-322": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "how-to-win-at-child-custody-battle-323": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "attraction-getting-what-you-want-324": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-art-of-asking-a-girl-out-325": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-fine-art-of-seduction-326": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "5-steps-to-online-dating-success-327": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "7-simple-ways-to-get-your-ex-back-328": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "the-abundance-manifesto-329": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "empowered-happiness-bible-330": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "5-secrets-to-staying-persistent-in-your-path-to-success-331": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "5-steps-to-finding-your-purpose-in-life-332": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "empowered-love-bible-333": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "attracting-wealth-through-the-law-of-attraction-334": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "mind-health-secrets-335": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "mind-hacking-secrets-336": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "side-hustle-337": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "greatness-through-gratitude-338": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "pequenos-almocos-saudaveis-para-uma-semana-339": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "lanches-saudaveis-para-uma-semana-340": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "jantares-saudaveis-para-uma-semana-341": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "sobremesas-saudaveis-para-uma-semana-342": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "exercicios-semanais-343": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "calorias-entram-calorias-saem-344": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "como-impulsionar-o-seu-metabolismo-345": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "R$ 14,90",
+    "currency": "BRL"
+  },
+  "adaptacao-de-materiais-digitais-287": {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",

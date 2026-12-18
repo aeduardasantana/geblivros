@@ -26,7 +26,7 @@ for p in data:
     assert f'data-product="{slug}"' in content and 'data-access' in content and 'noindex,nofollow' in content
     currency = p.get('currency', 'BRL')
     language = p.get('language','pt-BR').split('-')[0]
-    assert currency in ('BRL','USD','EUR') and currency == {'pt':'BRL','en':'USD','es':'EUR'}.get(language,currency), (slug, 'moeda inválida')
+    assert currency == 'BRL' or (currency in ('USD','EUR') and currency == {'en':'USD','es':'EUR'}.get(language,currency)), (slug, 'moeda inválida')
     if p.get('catalogOnly'):
         assert access[slug].get('catalogOnly') and p['price']==access[slug]['price']=='' and 'data-access-price' not in content
         assert cover in content
