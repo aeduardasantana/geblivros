@@ -1776,6 +1776,358 @@ const offers = {
     "url": "",
     "price": "R$ 14,90",
     "currency": "BRL"
+  },
+  "dicas-de-saude-comprovada-088": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "super-alimentos-antienvelhecimento-089": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "adeus-a-depressao-090": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "sopa-para-emagrecer-091": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-perder-peso-comendo-092": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-queimar-gordura-com-danca-094": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "tenha-uma-barriga-chapada-facilmente-095": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "alimentos-caseiros-para-animais-096": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "online-business-plan-097": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "um-guia-para-gestao-da-reputacao-online-172": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "unlocking-the-niche-code-185": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "30-truques-para-maximizar-as-taxas-de-conversao-188": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "referral-marketing-special-report-203": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "google-exposto-222": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "google-adsense-para-blog-monetizacao-224": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "aprenda-como-montar-e-ganhar-dinheiro-com-seu-blog-wordpress-v1-0-225": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "30-maximum-conversion-rate-tips-228": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-receber-dinheiro-online-232": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "dezenove-regras-operacionais-para-se-tornar-um-vencedor-235": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "pequeno-mestria-negocios-236": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "7-key-elements-every-successful-marketer-follows-237": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "show-me-the-plan-part-1-243": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "show-me-the-plan-part-2-244": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "infonegocio-como-ganhar-dinheiro-vendendo-produtos-digitais-pela-internet-245": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "manual-mini-site-no-blogger-246": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "maquina-de-trafego-247": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "mr-x-reveals-all-249": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "google-secrets-251": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "a-fabrica-dos-sonhos-254": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "7-caminhos-para-um-trafego-ilimitado-258": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "bum-marketing-259": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "the-jvzoo-success-story-260": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-ter-lucros-com-a-publicidade-no-facebook-264": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "despeca-o-seu-patrao-267": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-ganhar-dinheiro-online-269": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "como-ganhar-dinheiro-na-internet-sem-gastar-270": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "desperate-market-domination-271": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "link-wheel-mastery-272": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "as-3-melhores-maneiras-de-ganhar-dinheiro-na-internet-273": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "marketing-de-rede-dicas-para-o-sucesso-276": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "as-armadilhas-mortais-do-marketing-de-rede-279": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "a-sobrevivencia-no-marketing-de-rede-280": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "1-fato-revolucionario-que-pode-mudar-sua-vida-hoje-281": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
+  },
+  "resale-rights-the-alternative-298": {
+    "mode": "coming_soon",
+    "enabled": false,
+    "url": "",
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
   }
 };
 const slug = document.body.dataset.product;
@@ -1787,7 +2139,7 @@ const caption = lang === 'en' ? (free ? 'ACCESS FOR FREE' : 'BUY') : lang === 'e
 let url;
 try { const candidate = new URL(offer.url); if (candidate.protocol === 'https:') url = candidate.href; } catch (_) {}
 document.querySelectorAll('[data-access]').forEach(node => {
-  node.textContent = caption;
+  node.textContent = offer.catalogOnly ? (lang === 'en' ? 'UNAVAILABLE' : 'INDISPONÍVEL') : caption;
   if (offer.enabled === true && url && ['paid','free'].includes(offer.mode)) {
     const link = document.createElement('a');
     link.className = node.className; link.href = url; link.textContent = caption;
