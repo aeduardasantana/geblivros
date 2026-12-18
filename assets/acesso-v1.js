@@ -1278,8 +1278,9 @@ const offers = {
     "mode": "coming_soon",
     "enabled": false,
     "url": "",
-    "price": "R$ 14,90",
-    "currency": "BRL"
+    "price": "",
+    "currency": "BRL",
+    "catalogOnly": true
   },
   "21-dicas-para-recrutar-afiliados-196": {
     "mode": "coming_soon",
