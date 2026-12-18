@@ -31,6 +31,6 @@ A sessão expira em 24 horas. Para perda de sessão, prepare atendimento e recup
 2. Provisionar o serviço, HTTPS, armazenamento privado, backups, limites de tráfego e monitoramento.
 3. Criar a chave no painel da conta e configurar no ambiente privado. A InfinitePay não oferece sandbox. Qualquer teste real exige autorização para cobrança e eventual estorno.
 4. Validar retorno, webhook, valor, download, reenvio de notificação, perda de sessão e estorno em ambiente controlado.
-5. Alterar apenas o registro do botão do produto em `assets/acesso-v1.js` para modo paid, enabled true e URL `/checkout-api/start?product=282`. Conferir a página pública após publicação.
+5. Alterar apenas o registro do botão do produto em `assets/acesso-v1.js` para modo paid, enabled true e URL `https://geblivros.grupoeduardabispo.com.br/checkout-api/start?product=282`. Conferir a página pública após publicação.
 
 Documentação do provedor https://www.infinitepay.io/checkout-documentacao
