@@ -17,7 +17,20 @@ blocked = {"GBL-CAND-097", "GBL-CAND-297", "GBL-CAND-298"}
 for p in catalog:
     slug = p["slug"]
     if p.get("variantOf") or p["id"] in blocked:
+        old_price = p.get("price", "")
+        old_currency = p.get("currency", "BRL")
         p["currency"] = "BRL"
+        p["price"] = ""
+        p["catalogOnly"] = True
+        offers[slug].update(price="", currency="BRL", catalogOnly=True,
+                            enabled=False, url="", mode="coming_soon")
+        if old_price:
+            path = out / "livro" / slug / "index.html"
+            page = path.read_text()
+            old_label = ("US$ " + old_price.replace(",", ".") if old_currency == "USD"
+                         else "€ " + old_price if old_currency == "EUR" else "R$ " + old_price)
+            page = page.replace(old_label, "—")
+            path.write_text(page)
         continue
     old_price = p.get("price", "")
     if p.get("sample") is True:
