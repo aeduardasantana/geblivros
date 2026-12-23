@@ -13,3 +13,12 @@
 .exercise form input:not([type="submit"]),.exercise form textarea,.exercise form select{display:block;width:100%;min-width:0;padding:12px;border:1px solid var(--line);border-radius:5px;background:var(--white);color:var(--ink);text-align:center}
 .exercise form output{display:block;width:100%;text-align:center}
 .exercise form .small{margin:0;text-align:center}
+
+/* Oferta: cartão centralizado e ação em destaque */
+.offer .wrap{width:min(760px,calc(100% - 48px));margin-inline:auto;text-align:center}
+.offer .card,.offer .offer-card{width:100%;margin-inline:auto;text-align:center;padding:clamp(24px,4vw,48px)}
+.offer .offer-card-top,.offer .offer-head,.offer .offer-list{justify-content:center}
+.offer p{margin-inline:auto}
+.offer [data-access]{margin:20px auto 12px;min-height:46px;padding:12px 24px;border-radius:6px;font-weight:700}
+.offer [data-access]:disabled{background:#e8e2d8;color:#514f56;border:1px solid #c9c1b5;opacity:1;cursor:not-allowed}
+@media(max-width:700px){.offer .wrap{width:calc(100% - 32px)}}
